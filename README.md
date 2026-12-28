@@ -23,20 +23,20 @@ Community lists and showcases that feed the watch, including the neiii, Ucok23, 
 
 ## Current counts (2026-12-27)
 
-The registry holds **2,654 records**. **2,576** are verified (a live repository whose tree contains `.blood` files).
+The registry holds **2,630 records**. **2,552** are verified: unique repositories that were live on GitHub at the read-only recheck on Dec 27, 2026, 6:33 PM PT, and whose tree contains `.blood` files. They come from **1,506** owners.
 
 | Status | Records | Meaning |
 | --- | ---: | --- |
-| listed | 143 | Listed on a merged Build on Blood surface (`build-on-blood/awesome-blood` or `build-on-blood/blood-agents`) |
+| listed | 142 | Listed on a merged Build on Blood surface (`build-on-blood/awesome-blood` or `build-on-blood/blood-agents`) |
 | proposed | 126 | Proposed in an open listing pull request, not yet merged |
-| verified | 2,313 | Verified Blood build, not listed or proposed |
+| verified | 2,290 | Verified Blood build, not listed or proposed |
 | lead | 56 | Seen, but not verified as a Blood build |
 | ecosystem | 16 | Ecosystem index, list, or tooling repository |
-| **Total** | **2,654** | |
+| **Total** | **2,630** | |
 
-15 records are archived repositories, flagged `archived: true`. The [graveyard](leads/graveyard.md) holds entries that are not registry records: dead links, empty repositories, repositories with no `.blood` files, and former names merged into their current repository. It held 40 entries after the 2026-12-26 sweeps and 78 after the 2026-12-27 sweeps.
+14 records are archived repositories, flagged `archived: true`. The [graveyard](leads/graveyard.md) holds entries that are not registry records: dead links, empty repositories, repositories with no `.blood` files, and former names merged into their current repository. It held 40 entries after the 2026-12-26 sweeps and 78 after the 2026-12-27 sweeps. The live recheck on Dec 27, 2026, 6:33 PM PT moved 12 more dead links and 19 former names of renamed repositories there.
 
-The 2026-12-26 source data held 2,210 records. The public registry kept 2,170 of them and moved 40 to the graveyard. The 2026-12-27 sweeps (Run 4, Run 5, Run 6 and the lead checks) added 484 records. See [CHANGELOG.md](CHANGELOG.md) for the breakdown.
+The 2026-12-26 source data held 2,210 records. The public registry kept 2,170 of them and moved 40 to the graveyard. The 2026-12-27 sweeps (Run 4, Run 5, Run 6 and the lead checks) added 484 records. A live recheck on Dec 27, 2026, 6:33 PM PT then removed 12 repositories that now return HTTP 404 and merged 12 records of renamed repositories into their current names, leaving 2,630 records. See [CHANGELOG.md](CHANGELOG.md) for the breakdown.
 
 ## How to read a record
 

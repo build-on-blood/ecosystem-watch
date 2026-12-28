@@ -2,6 +2,64 @@
 
 Dated public summary of Ecosystem Watch sweeps. Details are in [`digests/`](digests/).
 
+## 2026-12-27 — Live recheck and count reconciliation (6:33 PM PT)
+
+Every record in the public registry was rechecked read-only against the GitHub API on Dec 27, 2026, at 6:33 PM PT. The cut-off is the registry after the 2026-12-27 sweeps Run 4, Run 5, Run 6 and the lead checks. Later sweeps are not included.
+
+| Step | Records | Verified |
+| --- | ---: | ---: |
+| Public registry after the Run 4 to Run 6 sync | 2,654 | 2,576 |
+| Repositories that now return HTTP 404, moved to the graveyard | -12 | -12 |
+| Records under a former name, merged into the current repository's record | -12 | -12 |
+| **Public registry records** | **2,630** | **2,552** |
+
+**2,552 unique, live verified Blood repositories, from 1,506 owners, as of Dec 27, 2026, 6:33 PM PT.**
+
+Status counts: listed 142, proposed 126, verified 2,290, lead 56, ecosystem 16. Verified records: 2,552. Archived repositories flagged: 14. The listed count fell by one because `Blood-Labs/bring` and `blood-stack/bring` were two listed records of the same repository.
+
+Seven more renamed repositories had no separate record under the current name. Those records were moved to the current name, with the old name kept in `former_names`.
+
+### Dead links found at the live recheck
+
+| Repository | Seen on | Licence | .blood files | Description |
+| --- | --- | --- | ---: | --- |
+| [BenMcH/bloodpress](https://github.com/BenMcH/bloodpress) | github:topic:blood-lang | MIT | 8 | Your morning edition, written in Blood — a local-first daily newspaper and command center in one native bin... |
+| [ilhamfadheel/platen](https://github.com/ilhamfadheel/platen) | github:topic | GPL-2.0 | 15 | Scan with old USB HP scanners that have no Wi-Fi, on today's Macs and Windows PCs. Free and open source. HP... |
+| [MythicCaretakerTally/xdudbf](https://github.com/MythicCaretakerTally/xdudbf) | github:readme-created | none | 84 | Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, i... |
+| [pathei-kosmos/marrow](https://github.com/pathei-kosmos/marrow) | awesome-blood:ExtraBinoss, awesome-blood:govard108 | MIT | 9 | Standalone in-memory RESP2 key-value server written in Blood. |
+| [sanguine-blood/blood-cassette](https://github.com/sanguine-blood/blood-cassette) | github:topic:blood-lang | MIT | 46 | Record HTTP traffic once and replay it in Blood (blood-lang.org) tests with no network |
+| [sanguine-blood/blood-checkpoint](https://github.com/sanguine-blood/blood-checkpoint) | github:topic:blood-lang | none | 82 | Snapshot and restore a working tree in Blood (blood-lang.org) without touching its .git |
+| [sanguine-blood/blood-curl](https://github.com/sanguine-blood/blood-curl) | github:topic:blood-lang | MIT | 47 | An http.Client for Blood (blood-lang.org) backed by system libcurl: TLS 1.2/1.3, HTTP/2, proxies, and custo... |
+| [sanguine-blood/blood-login](https://github.com/sanguine-blood/blood-login) | github:topic:blood-lang | MIT | 56 | OAuth 2.0 login for Blood (blood-lang.org) command-line programs: browser PKCE, device flow, private token... |
+| [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine) | awesome-blood:ExtraBinoss, awesome-blood:govard108, github:topic:blood-lang | MIT | 448 | A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org) |
+| [sanguine-blood/sanguineos](https://github.com/sanguine-blood/sanguineos) | github:topic:blood-lang | MIT | 12 | A terminal-first workstation for the ClockworkPi uConsole CM4, built with Blood (blood-lang.org) and Debian... |
+| [slb350/sanguine](https://github.com/slb350/sanguine) | awesome-blood:ExtraBinoss, buildwithblood.com (long-tail showcase), github:code-search(config.blood/package.blood), github:topic:blood-lang | MIT | 199 | A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org) |
+| [TryWorld2026/BloodBar](https://github.com/TryWorld2026/BloodBar) | github:topic:blood-lang | GPL-3.0 | 20 | 用 Blood 重写的 Windows 11 任务栏 / Shell 替代，中文优先 · A Chinese-first Windows 11 taskbar/shell replacement rewritten... |
+
+### Former names reconciled at the live recheck
+
+| Former name | Current repository | Change |
+| --- | --- | --- |
+| [Blood-Labs/banger](https://github.com/Blood-Labs/banger) | [blood-stack/banger](https://github.com/blood-stack/banger) | duplicate record merged |
+| [Blood-Labs/bitty](https://github.com/Blood-Labs/bitty) | [blood-stack/bitty](https://github.com/blood-stack/bitty) | duplicate record merged |
+| [Blood-Labs/bond](https://github.com/Blood-Labs/bond) | [blood-stack/bond](https://github.com/blood-stack/bond) | duplicate record merged |
+| [Blood-Labs/brash](https://github.com/Blood-Labs/brash) | [blood-stack/brash](https://github.com/blood-stack/brash) | duplicate record merged |
+| [Blood-Labs/bring](https://github.com/Blood-Labs/bring) | [blood-stack/bring](https://github.com/blood-stack/bring) | duplicate record merged |
+| [Blood-Labs/bssh](https://github.com/Blood-Labs/bssh) | [blood-stack/bssh](https://github.com/blood-stack/bssh) | duplicate record merged |
+| [Blood-Labs/burn](https://github.com/Blood-Labs/burn) | [blood-stack/burn](https://github.com/blood-stack/burn) | duplicate record merged |
+| [LogicIncZo/upiqr-blood](https://github.com/LogicIncZo/upiqr-blood) | [LogicIncZo/bolope](https://github.com/LogicIncZo/bolope) | duplicate record merged |
+| [OxFrancesco/blotion](https://github.com/OxFrancesco/blotion) | [OxFrancesco/scar](https://github.com/OxFrancesco/scar) | duplicate record merged |
+| [xchrisbailey/marrow](https://github.com/xchrisbailey/marrow) | [xchrisbailey/rubric](https://github.com/xchrisbailey/rubric) | duplicate record merged |
+| [Zero-State-LLC/Psycursis-blood](https://github.com/Zero-State-LLC/Psycursis-blood) | [Zero-State-LLC/Blood-Orgy](https://github.com/Zero-State-LLC/Blood-Orgy) | duplicate record merged |
+| [zviryatko/1blrc-blood](https://github.com/zviryatko/1blrc-blood) | [zviryatko/1brc-blood](https://github.com/zviryatko/1brc-blood) | duplicate record merged |
+| [Blood-Labs/bmoi](https://github.com/Blood-Labs/bmoi) | [blood-stack/bmoi](https://github.com/blood-stack/bmoi) | record moved to the current name |
+| [Blood-Labs/bvid](https://github.com/Blood-Labs/bvid) | [blood-stack/bvid](https://github.com/blood-stack/bvid) | record moved to the current name |
+| [harciufff/holyGit](https://github.com/harciufff/holyGit) | [ecceddo/holyGit](https://github.com/ecceddo/holyGit) | record moved to the current name |
+| [saorsa-labs/agent-commander](https://github.com/saorsa-labs/agent-commander) | [saorsa-labs/mootstone](https://github.com/saorsa-labs/mootstone) | record moved to the current name |
+| [smrdotgg/t3tui](https://github.com/smrdotgg/t3tui) | [smrdotgg/t3native](https://github.com/smrdotgg/t3native) | record moved to the current name |
+| [SNooZyy2/hemogoblin](https://github.com/SNooZyy2/hemogoblin) | [SNooZyy2/jellyfin-tv.blood](https://github.com/SNooZyy2/jellyfin-tv.blood) | record moved to the current name |
+| [ThatOrJohn/marrow](https://github.com/ThatOrJohn/marrow) | [ThatOrJohn/osso](https://github.com/ThatOrJohn/osso) | record moved to the current name |
+
 ## 2026-12-27 — Sync of Run 4, Run 5, Run 6 and lead checks
 
 The public registry was brought up to date with the 2026-12-27 sweeps.

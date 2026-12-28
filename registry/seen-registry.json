@@ -1,22 +1,22 @@
 {
   "schema": "build-on-blood/ecosystem-watch registry v1",
   "updated": "2026-12-27",
-  "record_count": 2654,
+  "record_count": 2630,
   "counts": {
     "by_status": {
       "ecosystem": 16,
       "lead": 56,
-      "listed": 143,
+      "listed": 142,
       "proposed": 126,
-      "verified": 2313
+      "verified": 2290
     },
     "by_disposition": {
       "ecosystem": 22,
       "lead": 56,
-      "verified": 2576
+      "verified": 2552
     },
-    "verified": 2576,
-    "archived": 15
+    "verified": 2552,
+    "archived": 14
   },
   "records": [
     {
@@ -15261,30 +15261,6 @@
       "notes": ""
     },
     {
-      "repo": "BenMcH/bloodpress",
-      "owner": "BenMcH",
-      "name": "bloodpress",
-      "url": "https://github.com/BenMcH/bloodpress",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-25T05:08:14Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 8,
-      "one_liner": "Repo description: Your morning edition, written in Blood — a local-first daily newspaper and command center in one native binary + installable PWA.",
-      "evidence": "Live GitHub repo; git tree lists 8 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "bentonow/bento-blood",
       "owner": "bentonow",
       "name": "bento-blood",
@@ -17818,261 +17794,6 @@
       "notes": ""
     },
     {
-      "repo": "Blood-Labs/banger",
-      "owner": "Blood-Labs",
-      "name": "banger",
-      "url": "https://github.com/Blood-Labs/banger",
-      "former_names": [
-        "Kevin-Mok/banger"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T22:14:18Z",
-      "source": [
-        "github:code",
-        "github:code-search(config.blood/package.blood)"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 80,
-      "one_liner": "Repo description: A ranger rewrite in Blood: terminal and window file manager using your own ranger keys. Work in progress.",
-      "evidence": "Live GitHub repo; git tree lists 80 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "author description: A ranger rewrite in Blood: same rc.conf and keys, three terminal columns, plus a window with a photo grid. Work in progress. Former name: Kevin-Mok/banger (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/bitty",
-      "owner": "Blood-Labs",
-      "name": "bitty",
-      "url": "https://github.com/Blood-Labs/bitty",
-      "former_names": [
-        "Kevin-Mok/bitty"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T01:06:48Z",
-      "source": [
-        "github:code",
-        "github:code-search(config.blood/package.blood)"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 76,
-      "one_liner": "Repo description: Transparent, Fibonacci-tiled X11 terminal in Blood, built toward Kitty-beating startup",
-      "evidence": "Live GitHub repo; git tree lists 76 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "author description: A transparent, Fibonacci-tiled terminal in Blood for Linux X11, built to put a Fish prompt on screen faster than Kitty. Former name: Kevin-Mok/bitty (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/bmoi",
-      "owner": "Blood-Labs",
-      "name": "bmoi",
-      "url": "https://github.com/Blood-Labs/bmoi",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T22:17:15Z",
-      "source": [
-        "github:topic"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 25,
-      "one_liner": "Repo description: A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing.",
-      "evidence": "Live GitHub repo; git tree lists 25 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "Blood-Labs/bond",
-      "owner": "Blood-Labs",
-      "name": "bond",
-      "url": "https://github.com/Blood-Labs/bond",
-      "former_names": [
-        "Kevin-Mok/bond"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T01:28:16Z",
-      "source": [
-        "github:code",
-        "github:code-search(config.blood/package.blood)"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 77,
-      "one_liner": "Repo description: A photo viewer where zooming never waits: every picture becomes a BC7 copy the GPU reads with no decode. Written in Blood, the native language that proves which code touches your disk.",
-      "evidence": "Live GitHub repo; git tree lists 77 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "author description: A native Linux photo viewer written in Blood: every photo becomes a BC7 copy the GPU reads directly, so zoom never waits on a decode. Former name: Kevin-Mok/bond (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/brash",
-      "owner": "Blood-Labs",
-      "name": "brash",
-      "url": "https://github.com/Blood-Labs/brash",
-      "former_names": [
-        "Kevin-Mok/brash"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T01:52:15Z",
-      "source": [
-        "github:code-search(config.blood/package.blood)",
-        "github:topic"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 319,
-      "one_liner": "Repo description: Fish-compatible shell in Blood that repairs pasted AI-terminal commands",
-      "evidence": "Live GitHub repo; git tree lists 319 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "author description: Fish-compatible shell in Blood, built so a command pasted out of an AI terminal becomes one line you can run. Former name: Kevin-Mok/brash (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/bring",
-      "owner": "Blood-Labs",
-      "name": "bring",
-      "url": "https://github.com/Blood-Labs/bring",
-      "former_names": [
-        "Kevin-Mok/bring"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T22:15:59Z",
-      "source": [
-        "github:code-search(config.blood/package.blood)",
-        "github:topic:blood-lang",
-        "github:topic_pushed"
-      ],
-      "licence": "MIT",
-      "status": "listed",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 66,
-      "one_liner": "A local orchestrator that runs Claude, Codex and OpenCode coding agents, written in Blood.",
-      "evidence": "Live GitHub repo; git tree lists 66 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [
-        {
-          "surface": "build-on-blood/blood-agents",
-          "route": "commit",
-          "ref": "a16b6a7",
-          "url": "https://github.com/build-on-blood/blood-agents/commit/a16b6a7",
-          "commit": "a16b6a7",
-          "state": "listed",
-          "date": "2026-12-26"
-        }
-      ],
-      "proposed_on": [],
-      "notes": "author description: Local coding-agent orchestrator: runs Claude, Codex and OpenCode in sandboxed git worktrees, keeps one event log, merges only on approval. Former name: Kevin-Mok/bring (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/bssh",
-      "owner": "Blood-Labs",
-      "name": "bssh",
-      "url": "https://github.com/Blood-Labs/bssh",
-      "former_names": [
-        "Kevin-Mok/bssh"
-      ],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T01:41:15Z",
-      "source": [
-        "github:code-search(config.blood/package.blood)",
-        "github:topic"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 19,
-      "one_liner": "Repo description: Pixel 9 remote terminal: persistent Fish and Bash sessions on a Linux PC, daemon in Blood",
-      "evidence": "Live GitHub repo; git tree lists 19 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "author description: An Android terminal for a Linux PC: Fish and Bash sessions survive a dropped connection, and the phone reattaches to the same process. Former name: Kevin-Mok/bssh (GitHub redirects to the current name)."
-    },
-    {
-      "repo": "Blood-Labs/burn",
-      "owner": "Blood-Labs",
-      "name": "burn",
-      "url": "https://github.com/Blood-Labs/burn",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T02:03:41Z",
-      "source": [
-        "github:topic_created"
-      ],
-      "licence": "MIT",
-      "status": "listed",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 46,
-      "one_liner": "A terminal dashboard that shows remaining AI coding quota, written in Blood.",
-      "evidence": "Live GitHub repo; git tree lists 46 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [
-        {
-          "surface": "build-on-blood/blood-agents",
-          "route": "commit",
-          "ref": "a16b6a7",
-          "url": "https://github.com/build-on-blood/blood-agents/commit/a16b6a7",
-          "commit": "a16b6a7",
-          "state": "listed",
-          "date": "2026-12-26"
-        }
-      ],
-      "proposed_on": [],
-      "notes": "author description: Terminal dashboard in Blood that shows how much AI coding quota is left and how hard you can burn it before reset."
-    },
-    {
-      "repo": "Blood-Labs/bvid",
-      "owner": "Blood-Labs",
-      "name": "bvid",
-      "url": "https://github.com/Blood-Labs/bvid",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T22:13:56Z",
-      "source": [
-        "github:topic"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 28,
-      "one_liner": "Repo description: Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal.",
-      "evidence": "Live GitHub repo; git tree lists 28 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "blood-school/blood-in-the-browser",
       "owner": "blood-school",
       "name": "blood-in-the-browser",
@@ -18126,11 +17847,16 @@
       "owner": "blood-stack",
       "name": "banger",
       "url": "https://github.com/blood-stack/banger",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/banger",
+        "Kevin-Mok/banger"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T16:01:12Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "github:code",
+        "github:code-search(config.blood/package.blood)"
       ],
       "licence": "MIT",
       "status": "proposed",
@@ -18153,18 +17879,23 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged."
+      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged. Former name: Blood-Labs/banger (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/bitty",
       "owner": "blood-stack",
       "name": "bitty",
       "url": "https://github.com/blood-stack/bitty",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/bitty",
+        "Kevin-Mok/bitty"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T01:06:48Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "github:code",
+        "github:code-search(config.blood/package.blood)"
       ],
       "licence": "none",
       "status": "verified",
@@ -18177,18 +17908,49 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Blood code present, no licence file. Not proposed for listing."
+      "notes": "Blood code present, no licence file. Not proposed for listing. Former name: Blood-Labs/bitty (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
+    },
+    {
+      "repo": "blood-stack/bmoi",
+      "owner": "blood-stack",
+      "name": "bmoi",
+      "url": "https://github.com/blood-stack/bmoi",
+      "former_names": [
+        "Blood-Labs/bmoi"
+      ],
+      "first_seen": "2026-12-26",
+      "last_activity": "2026-12-26T22:17:15Z",
+      "source": [
+        "github:topic"
+      ],
+      "licence": "MIT",
+      "status": "verified",
+      "disposition": "verified",
+      "verified": true,
+      "archived": false,
+      "blood_files": 25,
+      "one_liner": "Repo description: A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing.",
+      "evidence": "Live GitHub repo; git tree lists 25 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
+      "author_reported_claims": [],
+      "listed_on": [],
+      "proposed_on": [],
+      "notes": "Former name: Blood-Labs/bmoi (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/bond",
       "owner": "blood-stack",
       "name": "bond",
       "url": "https://github.com/blood-stack/bond",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/bond",
+        "Kevin-Mok/bond"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T01:28:16Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "github:code",
+        "github:code-search(config.blood/package.blood)"
       ],
       "licence": "MIT",
       "status": "proposed",
@@ -18211,18 +17973,23 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged."
+      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged. Former name: Blood-Labs/bond (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/brash",
       "owner": "blood-stack",
       "name": "brash",
       "url": "https://github.com/blood-stack/brash",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/brash",
+        "Kevin-Mok/brash"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T16:40:13Z",
       "source": [
-        "github:topic_pushed"
+        "github:topic_pushed",
+        "github:code-search(config.blood/package.blood)",
+        "github:topic"
       ],
       "licence": "none",
       "status": "verified",
@@ -18235,18 +18002,24 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Blood code present, no licence file. Not proposed for listing."
+      "notes": "Blood code present, no licence file. Not proposed for listing. Former name: Blood-Labs/brash (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/bring",
       "owner": "blood-stack",
       "name": "bring",
       "url": "https://github.com/blood-stack/bring",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/bring",
+        "Kevin-Mok/bring"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-26T22:15:59Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "github:code-search(config.blood/package.blood)",
+        "github:topic:blood-lang",
+        "github:topic_pushed"
       ],
       "licence": "MIT",
       "status": "listed",
@@ -18266,6 +18039,15 @@
           "commit": "9aec064991434db10a9e7d8d7d65a7e106a98746",
           "state": "listed",
           "date": "2026-12-27"
+        },
+        {
+          "surface": "build-on-blood/blood-agents",
+          "route": "commit",
+          "ref": "a16b6a7",
+          "url": "https://github.com/build-on-blood/blood-agents/commit/a16b6a7",
+          "commit": "a16b6a7",
+          "state": "listed",
+          "date": "2026-12-26"
         }
       ],
       "proposed_on": [
@@ -18279,18 +18061,23 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Listed 2026-12-27 on build-on-blood/blood-agents (9aec064). Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged."
+      "notes": "Listed 2026-12-27 on build-on-blood/blood-agents (9aec064). Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged. Former name: Blood-Labs/bring (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/bssh",
       "owner": "blood-stack",
       "name": "bssh",
       "url": "https://github.com/blood-stack/bssh",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/bssh",
+        "Kevin-Mok/bssh"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T01:41:15Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "github:code-search(config.blood/package.blood)",
+        "github:topic"
       ],
       "licence": "MIT",
       "status": "verified",
@@ -18303,21 +18090,24 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
+      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap). Former name: Blood-Labs/bssh (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/burn",
       "owner": "blood-stack",
       "name": "burn",
       "url": "https://github.com/blood-stack/burn",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Blood-Labs/burn"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T16:42:12Z",
       "source": [
-        "github:topic_pushed"
+        "github:topic_pushed",
+        "github:topic_created"
       ],
       "licence": "MIT",
-      "status": "verified",
+      "status": "listed",
       "disposition": "verified",
       "verified": true,
       "archived": false,
@@ -18325,9 +18115,19 @@
       "one_liner": "Repo description: Terminal dashboard in Blood that shows how much AI coding quota is left and how hard you can burn it before reset.",
       "evidence": "Live GitHub repo; git tree lists 51 .blood file(s) (read-only tree scan, Run 6, 2026-12-27).",
       "author_reported_claims": [],
-      "listed_on": [],
+      "listed_on": [
+        {
+          "surface": "build-on-blood/blood-agents",
+          "route": "commit",
+          "ref": "a16b6a7",
+          "url": "https://github.com/build-on-blood/blood-agents/commit/a16b6a7",
+          "commit": "a16b6a7",
+          "state": "listed",
+          "date": "2026-12-26"
+        }
+      ],
       "proposed_on": [],
-      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
+      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap). Former name: Blood-Labs/burn (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "blood-stack/burst",
@@ -18352,6 +18152,32 @@
       "listed_on": [],
       "proposed_on": [],
       "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
+    },
+    {
+      "repo": "blood-stack/bvid",
+      "owner": "blood-stack",
+      "name": "bvid",
+      "url": "https://github.com/blood-stack/bvid",
+      "former_names": [
+        "Blood-Labs/bvid"
+      ],
+      "first_seen": "2026-12-26",
+      "last_activity": "2026-12-26T22:13:56Z",
+      "source": [
+        "github:topic"
+      ],
+      "licence": "MIT",
+      "status": "verified",
+      "disposition": "verified",
+      "verified": true,
+      "archived": false,
+      "blood_files": 28,
+      "one_liner": "Repo description: Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal.",
+      "evidence": "Live GitHub repo; git tree lists 28 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
+      "author_reported_claims": [],
+      "listed_on": [],
+      "proposed_on": [],
+      "notes": "Former name: Blood-Labs/bvid (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "Bloodstride-Labs/bloodframe",
@@ -26065,6 +25891,32 @@
       "notes": ""
     },
     {
+      "repo": "ecceddo/holyGit",
+      "owner": "ecceddo",
+      "name": "holyGit",
+      "url": "https://github.com/ecceddo/holyGit",
+      "former_names": [
+        "harciufff/holyGit"
+      ],
+      "first_seen": "2026-12-26",
+      "last_activity": "2026-12-23T21:54:17Z",
+      "source": [
+        "awesome-blood:ExtraBinoss"
+      ],
+      "licence": "none",
+      "status": "verified",
+      "disposition": "verified",
+      "verified": true,
+      "archived": false,
+      "blood_files": 39,
+      "one_liner": "",
+      "evidence": "Live GitHub repo; git tree lists 39 .blood file(s) (read-only tree scan, 2026-12-26).",
+      "author_reported_claims": [],
+      "listed_on": [],
+      "proposed_on": [],
+      "notes": "Former name: harciufff/holyGit (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
+    },
+    {
       "repo": "echohtp/blood-pda",
       "owner": "echohtp",
       "name": "blood-pda",
@@ -30549,30 +30401,6 @@
       "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
     },
     {
-      "repo": "harciufff/holyGit",
-      "owner": "harciufff",
-      "name": "holyGit",
-      "url": "https://github.com/harciufff/holyGit",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-23T21:54:17Z",
-      "source": [
-        "awesome-blood:ExtraBinoss"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 39,
-      "one_liner": "",
-      "evidence": "Live GitHub repo; git tree lists 39 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "HarjjotSinghh/bloodmpeg",
       "owner": "HarjjotSinghh",
       "name": "bloodmpeg",
@@ -32112,30 +31940,6 @@
       "blood_files": 33,
       "one_liner": "Repo description: Lector/rasterizador de PDF escrito en Blood para PDF arena",
       "evidence": "Live GitHub repo; git tree lists 33 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "ilhamfadheel/platen",
-      "owner": "ilhamfadheel",
-      "name": "platen",
-      "url": "https://github.com/ilhamfadheel/platen",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T00:37:27Z",
-      "source": [
-        "github:topic"
-      ],
-      "licence": "GPL-2.0",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 15,
-      "one_liner": "Repo description: Scan with old USB HP scanners that have no Wi-Fi, on today's Macs and Windows PCs. Free and open source. HP dropped the software, the scanners still w",
-      "evidence": "Live GitHub repo; git tree lists 15 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
@@ -38793,12 +38597,14 @@
       "name": "bolope",
       "url": "https://github.com/LogicIncZo/bolope",
       "former_names": [
-        "LogicIncZo/bolopay"
+        "LogicIncZo/bolopay",
+        "LogicIncZo/upiqr-blood"
       ],
-      "first_seen": "2026-12-27",
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T08:00:26Z",
       "source": [
-        "github:readme-created"
+        "github:readme-created",
+        "github:blood"
       ],
       "licence": "MIT",
       "status": "verified",
@@ -38811,31 +38617,7 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Former name: LogicIncZo/bolopay (GitHub redirects to the current name). Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
-    },
-    {
-      "repo": "LogicIncZo/upiqr-blood",
-      "owner": "LogicIncZo",
-      "name": "upiqr-blood",
-      "url": "https://github.com/LogicIncZo/upiqr-blood",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-27T02:14:50Z",
-      "source": [
-        "github:blood"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 11,
-      "one_liner": "Repo description: UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages",
-      "evidence": "Live GitHub repo; git tree lists 11 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
+      "notes": "Former name: LogicIncZo/bolopay (GitHub redirects to the current name). Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap). Former name: LogicIncZo/upiqr-blood (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "Logisite/walkcroc",
@@ -45165,30 +44947,6 @@
       "notes": ""
     },
     {
-      "repo": "MythicCaretakerTally/xdudbf",
-      "owner": "MythicCaretakerTally",
-      "name": "xdudbf",
-      "url": "https://github.com/MythicCaretakerTally/xdudbf",
-      "former_names": [],
-      "first_seen": "2026-12-27",
-      "last_activity": "2026-12-27T09:15:59Z",
-      "source": [
-        "github:readme-created"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 84,
-      "one_liner": "Repo description: Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, in Blood · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "evidence": "Live GitHub repo; git tree lists 84 .blood file(s) (read-only tree scan, Run 5, 2026-12-27).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "Blood code present, no licence file. Not proposed for listing."
-    },
-    {
       "repo": "n4n0byte/blood-forge",
       "owner": "n4n0byte",
       "name": "blood-forge",
@@ -49670,32 +49428,6 @@
       "notes": ""
     },
     {
-      "repo": "OxFrancesco/blotion",
-      "owner": "OxFrancesco",
-      "name": "blotion",
-      "url": "https://github.com/OxFrancesco/blotion",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-23T20:23:26Z",
-      "source": [
-        "awesome-blood:ExtraBinoss",
-        "awesome-blood:govard108",
-        "awesome-blood:neiii"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 147,
-      "one_liner": "Repo description: Unofficial port of Remotion to Blood: make videos with code, no browser, no GPU",
-      "evidence": "Live GitHub repo; git tree lists 147 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "OxFrancesco/BuddyClip",
       "owner": "OxFrancesco",
       "name": "BuddyClip",
@@ -49725,11 +49457,16 @@
       "owner": "OxFrancesco",
       "name": "scar",
       "url": "https://github.com/OxFrancesco/scar",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "OxFrancesco/blotion"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T13:40:22Z",
       "source": [
-        "github:code_search"
+        "github:code_search",
+        "awesome-blood:ExtraBinoss",
+        "awesome-blood:govard108",
+        "awesome-blood:neiii"
       ],
       "licence": "MIT",
       "status": "proposed",
@@ -49752,7 +49489,7 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #15; open, not merged."
+      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #15; open, not merged. Former name: OxFrancesco/blotion (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "p-otero/vein",
@@ -50146,31 +49883,6 @@
       "blood_files": 83,
       "one_liner": "Repo description: Typed i18n for Blood: a macro reads ICU and MessageFormat 2 messages at compile time",
       "evidence": "Live GitHub repo; git tree lists 83 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "pathei-kosmos/marrow",
-      "owner": "pathei-kosmos",
-      "name": "marrow",
-      "url": "https://github.com/pathei-kosmos/marrow",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-23T18:01:41Z",
-      "source": [
-        "awesome-blood:ExtraBinoss",
-        "awesome-blood:govard108"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 9,
-      "one_liner": "Repo description: Standalone in-memory RESP2 key-value server written in Blood.",
-      "evidence": "Live GitHub repo; git tree lists 9 .blood file(s) (read-only tree scan, 2026-12-26).",
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
@@ -55488,152 +55200,6 @@
       "notes": ""
     },
     {
-      "repo": "sanguine-blood/blood-cassette",
-      "owner": "sanguine-blood",
-      "name": "blood-cassette",
-      "url": "https://github.com/sanguine-blood/blood-cassette",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T09:05:51Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 46,
-      "one_liner": "Repo description: Record HTTP traffic once and replay it in Blood (blood-lang.org) tests with no network",
-      "evidence": "Live GitHub repo; git tree lists 46 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "sanguine-blood/blood-checkpoint",
-      "owner": "sanguine-blood",
-      "name": "blood-checkpoint",
-      "url": "https://github.com/sanguine-blood/blood-checkpoint",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T07:28:02Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 82,
-      "one_liner": "Repo description: Snapshot and restore a working tree in Blood (blood-lang.org) without touching its .git",
-      "evidence": "Live repo. Default branch main has no git tree (404); branch build lists 82 .blood files (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "Blood code is on branch build, not default branch main."
-    },
-    {
-      "repo": "sanguine-blood/blood-curl",
-      "owner": "sanguine-blood",
-      "name": "blood-curl",
-      "url": "https://github.com/sanguine-blood/blood-curl",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T07:29:45Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 47,
-      "one_liner": "Repo description: An http.Client for Blood (blood-lang.org) backed by system libcurl: TLS 1.2/1.3, HTTP/2, proxies, and custom CAs",
-      "evidence": "Live GitHub repo; git tree lists 47 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "sanguine-blood/blood-login",
-      "owner": "sanguine-blood",
-      "name": "blood-login",
-      "url": "https://github.com/sanguine-blood/blood-login",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T09:26:28Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 56,
-      "one_liner": "Repo description: OAuth 2.0 login for Blood (blood-lang.org) command-line programs: browser PKCE, device flow, private token store, and refresh",
-      "evidence": "Live GitHub repo; git tree lists 56 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "sanguine-blood/sanguine",
-      "owner": "sanguine-blood",
-      "name": "sanguine",
-      "url": "https://github.com/sanguine-blood/sanguine",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T11:04:35Z",
-      "source": [
-        "awesome-blood:ExtraBinoss",
-        "awesome-blood:govard108",
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 448,
-      "one_liner": "Repo description: A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org)",
-      "evidence": "Live GitHub repo; git tree lists 448 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "sanguine-blood/sanguineos",
-      "owner": "sanguine-blood",
-      "name": "sanguineos",
-      "url": "https://github.com/sanguine-blood/sanguineos",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T10:40:33Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 12,
-      "one_liner": "Repo description: A terminal-first workstation for the ClockworkPi uConsole CM4, built with Blood (blood-lang.org) and Debian ARM64",
-      "evidence": "Live GitHub repo; git tree lists 12 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "sanjaycal/situationMonitorCanada",
       "owner": "sanjaycal",
       "name": "situationMonitorCanada",
@@ -55803,11 +55369,13 @@
       "notes": ""
     },
     {
-      "repo": "saorsa-labs/agent-commander",
+      "repo": "saorsa-labs/mootstone",
       "owner": "saorsa-labs",
-      "name": "agent-commander",
-      "url": "https://github.com/saorsa-labs/agent-commander",
-      "former_names": [],
+      "name": "mootstone",
+      "url": "https://github.com/saorsa-labs/mootstone",
+      "former_names": [
+        "saorsa-labs/agent-commander"
+      ],
       "first_seen": "2026-12-26",
       "last_activity": "2026-12-26T09:19:22Z",
       "source": [
@@ -55826,7 +55394,7 @@
       ],
       "listed_on": [],
       "proposed_on": [],
-      "notes": ""
+      "notes": "Former name: saorsa-labs/agent-commander (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "sapatevaibhav/blood2D",
@@ -58056,33 +57624,6 @@
       "notes": ""
     },
     {
-      "repo": "slb350/sanguine",
-      "owner": "slb350",
-      "name": "sanguine",
-      "url": "https://github.com/slb350/sanguine",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T07:28:51Z",
-      "source": [
-        "awesome-blood:ExtraBinoss",
-        "buildwithblood.com (long-tail showcase)",
-        "github:code-search(config.blood/package.blood)",
-        "github:topic:blood-lang"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 199,
-      "one_liner": "Repo description: A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org)",
-      "evidence": "Live GitHub repo; git tree lists 199 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "slfg/bloodChef",
       "owner": "slfg",
       "name": "bloodChef",
@@ -58377,11 +57918,13 @@
       "notes": ""
     },
     {
-      "repo": "smrdotgg/t3tui",
+      "repo": "smrdotgg/t3native",
       "owner": "smrdotgg",
-      "name": "t3tui",
-      "url": "https://github.com/smrdotgg/t3tui",
-      "former_names": [],
+      "name": "t3native",
+      "url": "https://github.com/smrdotgg/t3native",
+      "former_names": [
+        "smrdotgg/t3tui"
+      ],
       "first_seen": "2026-12-26",
       "last_activity": "2026-12-25T11:03:47Z",
       "source": [
@@ -58399,7 +57942,7 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": ""
+      "notes": "Former name: smrdotgg/t3tui (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "sn41lz/bloodreq",
@@ -58528,11 +58071,13 @@
       "notes": ""
     },
     {
-      "repo": "SNooZyy2/hemogoblin",
+      "repo": "SNooZyy2/jellyfin-tv.blood",
       "owner": "SNooZyy2",
-      "name": "hemogoblin",
-      "url": "https://github.com/SNooZyy2/hemogoblin",
-      "former_names": [],
+      "name": "jellyfin-tv.blood",
+      "url": "https://github.com/SNooZyy2/jellyfin-tv.blood",
+      "former_names": [
+        "SNooZyy2/hemogoblin"
+      ],
       "first_seen": "2026-12-27",
       "last_activity": "2026-12-27T05:13:33Z",
       "source": [
@@ -58559,7 +58104,7 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #14; open, not merged."
+      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #14; open, not merged. Former name: SNooZyy2/hemogoblin (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "socialitehermit/blood-infer",
@@ -61482,11 +61027,13 @@
       "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #24; open, not merged."
     },
     {
-      "repo": "ThatOrJohn/marrow",
+      "repo": "ThatOrJohn/osso",
       "owner": "ThatOrJohn",
-      "name": "marrow",
-      "url": "https://github.com/ThatOrJohn/marrow",
-      "former_names": [],
+      "name": "osso",
+      "url": "https://github.com/ThatOrJohn/osso",
+      "former_names": [
+        "ThatOrJohn/marrow"
+      ],
       "first_seen": "2026-12-26",
       "last_activity": "2026-12-26T13:34:33Z",
       "source": [
@@ -61514,7 +61061,7 @@
         }
       ],
       "proposed_on": [],
-      "notes": "Music workstation written in Blood (64 .blood files). This repo is written in Blood. Distinct from codepawl/marrow (ML framework) and MarrowMC/marrow (Minecraft mod loader). bloodbuilds.com listing 'marrow': creator John Walley; X https://x.com/TheJohnWalley. Listed 2026-12-26 on build-on-blood/awesome-blood (2163b93)."
+      "notes": "Music workstation written in Blood (64 .blood files). This repo is written in Blood. Distinct from codepawl/marrow (ML framework) and MarrowMC/marrow (Minecraft mod loader). bloodbuilds.com listing 'marrow': creator John Walley; X https://x.com/TheJohnWalley. Listed 2026-12-26 on build-on-blood/awesome-blood (2163b93). Former name: ThatOrJohn/marrow (GitHub redirects to the current name; renamed in the 2026-12-27 live recheck)."
     },
     {
       "repo": "TheAakashSingh/blood-seekho",
@@ -62983,30 +62530,6 @@
       "listed_on": [],
       "proposed_on": [],
       "notes": "Grimoire fold-in 2026-12-26: verified, held by the 25-entries-per-pull-request cap, queued for the next awesome-blood PR."
-    },
-    {
-      "repo": "TryWorld2026/BloodBar",
-      "owner": "TryWorld2026",
-      "name": "BloodBar",
-      "url": "https://github.com/TryWorld2026/BloodBar",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-25T14:59:38Z",
-      "source": [
-        "github:topic:blood-lang"
-      ],
-      "licence": "GPL-3.0",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": true,
-      "blood_files": 20,
-      "one_liner": "Repo description: 用 Blood 重写的 Windows 11 任务栏 / Shell 替代，中文优先 · A Chinese-first Windows 11 taskbar/shell replacement rewritten in Blood",
-      "evidence": "Live GitHub repo; git tree lists 20 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": "Archived on GitHub (read-only check, 2026-12-26)."
     },
     {
       "repo": "TryWorld2026/vein",
@@ -66854,39 +66377,18 @@
       "notes": "Blood code present, no licence file. Not proposed for listing."
     },
     {
-      "repo": "xchrisbailey/marrow",
-      "owner": "xchrisbailey",
-      "name": "marrow",
-      "url": "https://github.com/xchrisbailey/marrow",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T08:17:11Z",
-      "source": [
-        "github:code-search(config.blood/package.blood)"
-      ],
-      "licence": "MIT",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 66,
-      "one_liner": "",
-      "evidence": "Live GitHub repo; git tree lists 66 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "xchrisbailey/rubric",
       "owner": "xchrisbailey",
       "name": "rubric",
       "url": "https://github.com/xchrisbailey/rubric",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "xchrisbailey/marrow"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T07:18:04Z",
       "source": [
-        "github:code:config.blood"
+        "github:code:config.blood",
+        "github:code-search(config.blood/package.blood)"
       ],
       "licence": "MIT",
       "status": "proposed",
@@ -66909,7 +66411,7 @@
           "date": "2026-12-27"
         }
       ],
-      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #14; open, not merged."
+      "notes": "Proposed 2026-12-27 in build-on-blood/awesome-blood PR #14; open, not merged. Former name: xchrisbailey/marrow (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "xenxaarn/bloodlings",
@@ -68114,11 +67616,14 @@
       "owner": "Zero-State-LLC",
       "name": "Blood-Orgy",
       "url": "https://github.com/Zero-State-LLC/Blood-Orgy",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "Zero-State-LLC/Psycursis-blood"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T13:49:55Z",
       "source": [
-        "github:topic_pushed"
+        "github:topic_pushed",
+        "github:code-search(config.blood/package.blood)"
       ],
       "licence": "Apache-2.0",
       "status": "verified",
@@ -68131,7 +67636,7 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap)."
+      "notes": "Verified 2026-12-27; queued for a later listing batch (25-entries-per-pull-request cap). Former name: Zero-State-LLC/Psycursis-blood (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     },
     {
       "repo": "Zero-State-LLC/pawl-blood",
@@ -68152,30 +67657,6 @@
       "blood_files": 34,
       "one_liner": "Repo description: Blood programming language port of Pawl (test-suite ratchet & guard)",
       "evidence": "Live GitHub repo; git tree lists 34 .blood file(s) (read-only tree scan, 2026-12-26).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
-      "repo": "Zero-State-LLC/Psycursis-blood",
-      "owner": "Zero-State-LLC",
-      "name": "Psycursis-blood",
-      "url": "https://github.com/Zero-State-LLC/Psycursis-blood",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T15:18:06Z",
-      "source": [
-        "github:code-search(config.blood/package.blood)"
-      ],
-      "licence": "Apache-2.0",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 75,
-      "one_liner": "Repo description: Psycursis v9.0.0 — Pure Blood native rewrite: 1-64 parallel AI cursors, 75 MCP tools, zero runtime dependencies, Hallmark Wayfind /watch Mission Control",
-      "evidence": "Live GitHub repo; git tree lists 75 .blood file(s) (read-only tree scan, 2026-12-26).",
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
@@ -68472,39 +67953,18 @@
       "notes": "Multi-language benchmark with a small Blood implementation; benchmark numbers are author-reported. Not listed."
     },
     {
-      "repo": "zviryatko/1blrc-blood",
-      "owner": "zviryatko",
-      "name": "1blrc-blood",
-      "url": "https://github.com/zviryatko/1blrc-blood",
-      "former_names": [],
-      "first_seen": "2026-12-26",
-      "last_activity": "2026-12-26T22:01:49Z",
-      "source": [
-        "github:topic"
-      ],
-      "licence": "none",
-      "status": "verified",
-      "disposition": "verified",
-      "verified": true,
-      "archived": false,
-      "blood_files": 2,
-      "one_liner": "Repo description: One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks",
-      "evidence": "Live GitHub repo; git tree lists 2 .blood file(s) (read-only tree scan, 2026-12-26 Run 3).",
-      "author_reported_claims": [],
-      "listed_on": [],
-      "proposed_on": [],
-      "notes": ""
-    },
-    {
       "repo": "zviryatko/1brc-blood",
       "owner": "zviryatko",
       "name": "1brc-blood",
       "url": "https://github.com/zviryatko/1brc-blood",
-      "former_names": [],
-      "first_seen": "2026-12-27",
+      "former_names": [
+        "zviryatko/1blrc-blood"
+      ],
+      "first_seen": "2026-12-26",
       "last_activity": "2026-12-27T15:37:54Z",
       "source": [
-        "github:topic_pushed"
+        "github:topic_pushed",
+        "github:topic"
       ],
       "licence": "none",
       "status": "verified",
@@ -68517,7 +67977,7 @@
       "author_reported_claims": [],
       "listed_on": [],
       "proposed_on": [],
-      "notes": "Blood code present, no licence file. Not proposed for listing."
+      "notes": "Blood code present, no licence file. Not proposed for listing. Former name: zviryatko/1blrc-blood (GitHub redirects to the current name; merged 2026-12-27 live recheck)."
     }
   ]
 }

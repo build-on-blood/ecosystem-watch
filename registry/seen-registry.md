@@ -1,17 +1,17 @@
 # Seen registry
 
-Build on Blood Ecosystem Watch. 2654 records, sorted by repository name. Generated from `registry/seen-registry.json` by `scripts/render_registry.py`; edit the JSON, then regenerate this file. Last updated 2026-12-27.
+Build on Blood Ecosystem Watch. 2630 records, sorted by repository name. Generated from `registry/seen-registry.json` by `scripts/render_registry.py`; edit the JSON, then regenerate this file. Last updated 2026-12-27.
 
 | Status | Records | Meaning |
 | --- | ---: | --- |
-| listed | 143 | Listed on a merged Build on Blood surface (`build-on-blood/awesome-blood` or `build-on-blood/blood-agents`) |
+| listed | 142 | Listed on a merged Build on Blood surface (`build-on-blood/awesome-blood` or `build-on-blood/blood-agents`) |
 | proposed | 126 | Proposed in an open listing pull request, not yet merged |
-| verified | 2313 | Verified Blood build (live repo with `.blood` files), not listed or proposed |
+| verified | 2290 | Verified Blood build (live repo with `.blood` files), not listed or proposed |
 | lead | 56 | Seen, but not verified as a Blood build |
 | ecosystem | 16 | Ecosystem index, list, or tooling repository |
-| **Total** | **2654** | |
+| **Total** | **2630** | |
 
-Verified records: 2576. Archived repositories (flagged archived: yes): 15.
+Verified records: 2552. Archived repositories (flagged archived: yes): 14.
 
 | Repository | URL | Licence | Status | Disposition | .blood files | Verified | Archived | Former names | Listed on | Proposed on | Description |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
@@ -624,7 +624,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | benjam11n/zucchini-blood | https://github.com/benjam11n/zucchini-blood | MIT | verified | verified | 115 | yes | no |  |  |  | Zucchini, written in Blood |
 | BenMcH/azure-emulator | https://github.com/BenMcH/azure-emulator | none | verified | verified | 42 | yes | no |  |  |  | In-memory Azure emulator for integration tests. Nine services in one Blood executable. |
 | BenMcH/blood-drive | https://github.com/BenMcH/blood-drive | none | verified | verified | 39 | yes | no |  |  |  |  |
-| BenMcH/bloodpress | https://github.com/BenMcH/bloodpress | MIT | verified | verified | 8 | yes | no |  |  |  | Your morning edition, written in Blood — a local-first daily newspaper and command center in one native binary + installable PWA. |
 | bentonow/bento-blood | https://github.com/bentonow/bento-blood | none | verified | verified | 6 | yes | no |  |  |  |  |
 | bentsignal/blood-borne | https://github.com/bentsignal/blood-borne | GPL-2.0 | verified | verified | 469 | yes | no |  |  |  | The PC Bloodborne port rewritten in Blood |
 | bentsignal/spectrum | https://github.com/bentsignal/spectrum | MIT | verified | verified | 773 | yes | no |  |  |  | An everything app for digital art |
@@ -723,25 +722,18 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | blood-grimoire/vampiric-blood | https://github.com/blood-grimoire/vampiric-blood | MIT | verified | verified | 2 | yes | no |  |  |  | Vampiric Blood — a spell of the Blood Grimoire. Surge mode: a temporary capacity boost under load, time-boxed, that ends on schedule whether the load does or not. |
 | blood-grimoire/vendetta | https://github.com/blood-grimoire/vendetta | MIT | lead | lead | 0 | no | no |  |  |  | Vendetta — a proposed spell of the Blood Grimoire. Agents bound by Blood. |
 | blood-grimoire/will-of-the-necropolis | https://github.com/blood-grimoire/will-of-the-necropolis | MIT | verified | verified | 2 | yes | no |  |  |  | Will of the Necropolis — a spell of the Blood Grimoire. The failsafe at the threshold: below a declared line, damage counts less — a degraded-mode guard that keeps a tool standing when it would otherwise fall. |
-| Blood-Labs/banger | https://github.com/Blood-Labs/banger | MIT | verified | verified | 80 | yes | no | Kevin-Mok/banger |  |  | A ranger rewrite in Blood: terminal and window file manager using your own ranger keys. Work in progress. |
-| Blood-Labs/bitty | https://github.com/Blood-Labs/bitty | none | verified | verified | 76 | yes | no | Kevin-Mok/bitty |  |  | Transparent, Fibonacci-tiled X11 terminal in Blood, built toward Kitty-beating startup |
-| Blood-Labs/bmoi | https://github.com/Blood-Labs/bmoi | MIT | verified | verified | 25 | yes | no |  |  |  | A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing. |
-| Blood-Labs/bond | https://github.com/Blood-Labs/bond | MIT | verified | verified | 77 | yes | no | Kevin-Mok/bond |  |  | A photo viewer where zooming never waits: every picture becomes a BC7 copy the GPU reads with no decode. Written in Blood, the native language that proves which code touches your disk. |
-| Blood-Labs/brash | https://github.com/Blood-Labs/brash | none | verified | verified | 319 | yes | no | Kevin-Mok/brash |  |  | Fish-compatible shell in Blood that repairs pasted AI-terminal commands |
-| Blood-Labs/bring | https://github.com/Blood-Labs/bring | MIT | listed | verified | 66 | yes | no | Kevin-Mok/bring | build-on-blood/blood-agents@a16b6a7 (listed) |  | A local orchestrator that runs Claude, Codex and OpenCode coding agents, written in Blood. |
-| Blood-Labs/bssh | https://github.com/Blood-Labs/bssh | MIT | verified | verified | 19 | yes | no | Kevin-Mok/bssh |  |  | Pixel 9 remote terminal: persistent Fish and Bash sessions on a Linux PC, daemon in Blood |
-| Blood-Labs/burn | https://github.com/Blood-Labs/burn | MIT | listed | verified | 46 | yes | no |  | build-on-blood/blood-agents@a16b6a7 (listed) |  | A terminal dashboard that shows remaining AI coding quota, written in Blood. |
-| Blood-Labs/bvid | https://github.com/Blood-Labs/bvid | MIT | verified | verified | 28 | yes | no |  |  |  | Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal. |
 | blood-school/blood-in-the-browser | https://github.com/blood-school/blood-in-the-browser | MIT | verified | verified | 17 | yes | no |  |  |  | Blood's own checker and test runner, compiled to WebAssembly. Check and test Blood programs in a web page, with no server. Unofficial. |
 | blood-school/highlightjs-blood | https://github.com/blood-school/highlightjs-blood | MIT | verified | verified | 5 | yes | no |  |  |  | Highlight.js grammar for the Blood programming language (.blood). Unofficial. |
-| blood-stack/banger | https://github.com/blood-stack/banger | MIT | proposed | verified | 80 | yes | no |  |  | build-on-blood/awesome-blood PR #24 (open) | A ranger rewrite in Blood: same rc.conf and keys, three terminal columns, plus a window with a photo grid. Work in progress. |
-| blood-stack/bitty | https://github.com/blood-stack/bitty | none | verified | verified | 76 | yes | no |  |  |  | A transparent, Fibonacci-tiled terminal in Blood for Linux X11, built to put a Fish prompt on screen faster than Kitty. |
-| blood-stack/bond | https://github.com/blood-stack/bond | MIT | proposed | verified | 77 | yes | no |  |  | build-on-blood/awesome-blood PR #24 (open) | A native Linux photo viewer written in Blood: every photo becomes a BC7 copy the GPU reads directly, so zoom never waits on a decode. |
-| blood-stack/brash | https://github.com/blood-stack/brash | none | verified | verified | 329 | yes | no |  |  |  | Fish-compatible shell in Blood, built so a command pasted out of an AI terminal becomes one line you can run. |
-| blood-stack/bring | https://github.com/blood-stack/bring | MIT | listed | verified | 66 | yes | no |  | build-on-blood/blood-agents@9aec064 (listed) | build-on-blood/awesome-blood PR #24 (open) | Local coding-agent orchestrator: runs Claude, Codex and OpenCode in sandboxed git worktrees, keeps one event log, merges only on approval. |
-| blood-stack/bssh | https://github.com/blood-stack/bssh | MIT | verified | verified | 19 | yes | no |  |  |  | An Android terminal for a Linux PC: Fish and Bash sessions survive a dropped connection, and the phone reattaches to the same process. |
-| blood-stack/burn | https://github.com/blood-stack/burn | MIT | verified | verified | 51 | yes | no |  |  |  | Terminal dashboard in Blood that shows how much AI coding quota is left and how hard you can burn it before reset. |
+| blood-stack/banger | https://github.com/blood-stack/banger | MIT | proposed | verified | 80 | yes | no | Blood-Labs/banger, Kevin-Mok/banger |  | build-on-blood/awesome-blood PR #24 (open) | A ranger rewrite in Blood: same rc.conf and keys, three terminal columns, plus a window with a photo grid. Work in progress. |
+| blood-stack/bitty | https://github.com/blood-stack/bitty | none | verified | verified | 76 | yes | no | Blood-Labs/bitty, Kevin-Mok/bitty |  |  | A transparent, Fibonacci-tiled terminal in Blood for Linux X11, built to put a Fish prompt on screen faster than Kitty. |
+| blood-stack/bmoi | https://github.com/blood-stack/bmoi | MIT | verified | verified | 25 | yes | no | Blood-Labs/bmoi |  |  | A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing. |
+| blood-stack/bond | https://github.com/blood-stack/bond | MIT | proposed | verified | 77 | yes | no | Blood-Labs/bond, Kevin-Mok/bond |  | build-on-blood/awesome-blood PR #24 (open) | A native Linux photo viewer written in Blood: every photo becomes a BC7 copy the GPU reads directly, so zoom never waits on a decode. |
+| blood-stack/brash | https://github.com/blood-stack/brash | none | verified | verified | 329 | yes | no | Blood-Labs/brash, Kevin-Mok/brash |  |  | Fish-compatible shell in Blood, built so a command pasted out of an AI terminal becomes one line you can run. |
+| blood-stack/bring | https://github.com/blood-stack/bring | MIT | listed | verified | 66 | yes | no | Blood-Labs/bring, Kevin-Mok/bring | build-on-blood/blood-agents@9aec064 (listed); build-on-blood/blood-agents@a16b6a7 (listed) | build-on-blood/awesome-blood PR #24 (open) | Local coding-agent orchestrator: runs Claude, Codex and OpenCode in sandboxed git worktrees, keeps one event log, merges only on approval. |
+| blood-stack/bssh | https://github.com/blood-stack/bssh | MIT | verified | verified | 19 | yes | no | Blood-Labs/bssh, Kevin-Mok/bssh |  |  | An Android terminal for a Linux PC: Fish and Bash sessions survive a dropped connection, and the phone reattaches to the same process. |
+| blood-stack/burn | https://github.com/blood-stack/burn | MIT | listed | verified | 51 | yes | no | Blood-Labs/burn | build-on-blood/blood-agents@a16b6a7 (listed) |  | Terminal dashboard in Blood that shows how much AI coding quota is left and how hard you can burn it before reset. |
 | blood-stack/burst | https://github.com/blood-stack/burst | MIT | verified | verified | 11 | yes | no |  |  |  | Print-key X11 screenshots and WebM clips in Blood: drag a box, get a bordered PNG on the clipboard or a clip. |
+| blood-stack/bvid | https://github.com/blood-stack/bvid | MIT | verified | verified | 28 | yes | no | Blood-Labs/bvid |  |  | Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal. |
 | Bloodstride-Labs/bloodframe | https://github.com/Bloodstride-Labs/bloodframe | MIT | verified | verified | 3 | yes | no |  |  |  | A columnar analytics engine in Blood for typed tables, filtering, grouping and query execution |
 | Bloodstride-Labs/csvstride | https://github.com/Bloodstride-Labs/csvstride | MIT | verified | verified | 3 | yes | no |  |  |  | Parse quoted CSV, TSV and pipe-delimited tables without losing embedded newlines or leading zeros. |
 | Bloodstride-Labs/docstride | https://github.com/Bloodstride-Labs/docstride | MIT | verified | verified | 3 | yes | no |  |  |  | Write editable Word documents with headings, tables and page breaks from plain text. Built in Blood. |
@@ -1037,6 +1029,7 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | dzmitrys-dev/kardio | https://github.com/dzmitrys-dev/kardio | MIT | proposed | verified | 8 | yes | no |  |  | build-on-blood/awesome-blood PR #16 (open) | Full-stack web framework for Blood: explicit needs/fails, view without lifetimes, agent-first CLI (WIP) |
 | dzmitrys-dev/linq-blood-lang | https://github.com/dzmitrys-dev/linq-blood-lang | MIT | proposed | verified | 93 | yes | no |  |  | build-on-blood/awesome-blood PR #14 (open) | LINQ-style queries and a typed SQL builder for Blood. Experimental; Blood is pre-alpha. |
 | eaxmmt/studio-queue | https://github.com/eaxmmt/studio-queue | MIT | verified | verified | 21 | yes | no |  |  |  | A queue system for your agents running in Roblox studio |
+| ecceddo/holyGit | https://github.com/ecceddo/holyGit | none | verified | verified | 39 | yes | no | harciufff/holyGit |  |  |  |
 | echohtp/blood-pda | https://github.com/echohtp/blood-pda | MIT | verified | verified | 3 | yes | no |  |  |  | One import makes Solana PDAs and token addresses in @solana/web3.js many times faster. Written in Blood, runs as WebAssembly. |
 | echohtp/blood-web3 | https://github.com/echohtp/blood-web3 | MIT | lead | lead | 0 | no | no |  |  |  | Lead, not verified as containing Blood source in this repo. |
 | echohtp/blood58 | https://github.com/echohtp/blood58 | MIT | verified | verified | 4 | yes | no |  |  |  | Drop-in bs58, 14× faster. Base58 for JavaScript, written in Blood, shipped as WebAssembly. |
@@ -1206,7 +1199,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | halogen-gg/tendon | https://github.com/halogen-gg/tendon | MIT | verified | verified | 89 | yes | no |  |  |  | Write native Godot 4.8 extensions in Blood |
 | HansKristoffer/agentgate | https://github.com/HansKristoffer/agentgate | none | verified | verified | 342 | yes | no |  |  |  |  |
 | hapwi/tot | https://github.com/hapwi/tot | MIT | verified | verified | 466 | yes | no |  |  |  | A persistent local head developer |
-| harciufff/holyGit | https://github.com/harciufff/holyGit | none | verified | verified | 39 | yes | no |  |  |  |  |
 | HarjjotSinghh/bloodmpeg | https://github.com/HarjjotSinghh/bloodmpeg | MIT | verified | verified | 1049 | yes | no |  |  |  | A media converter written in Blood. Transcode H.264 and AAC, filter clips and write HLS with bmpeg. No FFmpeg runtime required. |
 | HarjjotSinghh/bloodseal | https://github.com/HarjjotSinghh/bloodseal | MIT | verified | verified | 86 | yes | no |  |  |  | Turn a program written in Blood into a Mac app: icon, .app, signature and .dmg |
 | harsh2204/siri-tts | https://github.com/harsh2204/siri-tts | MIT | verified | verified | 60 | yes | no |  |  |  | On-device text-to-speech for Apple silicon Macs. Use Siri voices from the command line or a local HTTP API, export WAV, CAF or PCM, and get word timings. |
@@ -1267,7 +1259,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | iGusky/blooder | https://github.com/iGusky/blooder | MIT | verified | verified | 17 | yes | no |  |  |  | A terminal file explorer written in Blood. An experiment in agentic development. |
 | IKatsuba/bloodswarm | https://github.com/IKatsuba/bloodswarm | MIT | verified | verified | 18 | yes | no |  |  |  | Two AI agents command liquid particle swarms over MCP, in realtime, in your terminal. An experiment in the pre-alpha Blood language. |
 | ikurotime/blood-pdf | https://github.com/ikurotime/blood-pdf | NOASSERTION | verified | verified | 33 | yes | no |  |  |  | Lector/rasterizador de PDF escrito en Blood para PDF arena |
-| ilhamfadheel/platen | https://github.com/ilhamfadheel/platen | GPL-2.0 | verified | verified | 15 | yes | no |  |  |  | Scan with old USB HP scanners that have no Wi-Fi, on today's Macs and Windows PCs. Free and open source. HP dropped the software, the scanners still w |
 | illinis/blood-gd | https://github.com/illinis/blood-gd | none | verified | verified | 17 | yes | no |  |  |  | some game development using blood programming language |
 | Illyism/bloodtorrent | https://github.com/Illyism/bloodtorrent | MIT | verified | verified | 18 | yes | no |  |  |  | Native BitTorrent client, instant video & audio streamer, and CastV2 TV player built in Blood. 1.7 MB engine, Metal GPU macOS app, 0 idle ports. |
 | ilrein/rampage | https://github.com/ilrein/rampage | MIT | verified | verified | 75 | yes | no |  |  |  | An experimental MMORPG server framework written in Blood |
@@ -1527,8 +1518,7 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | ljt019/tusk | https://github.com/ljt019/tusk | MIT | listed | verified | 78 | yes | no |  | build-on-blood/awesome-blood@2163b93 (listed); build-on-blood/blood-agents@189182b (listed); neiii/awesome-blood PR #77 (merged) |  | Inference engine built for Base Labs' SystemOne decision model family, written in Blood |
 | lnwthai1688-cyber/madewithblood | https://github.com/lnwthai1688-cyber/madewithblood | MIT | verified | verified | 2 | yes | no |  |  |  |  |
 | Logan9312/Bloodcord | https://github.com/Logan9312/Bloodcord | MIT | verified | verified | 88 | yes | no |  |  |  | A Discord library for Blood |
-| LogicIncZo/bolope | https://github.com/LogicIncZo/bolope | MIT | verified | verified | 11 | yes | no | LogicIncZo/bolopay |  |  | UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages |
-| LogicIncZo/upiqr-blood | https://github.com/LogicIncZo/upiqr-blood | MIT | verified | verified | 11 | yes | no |  |  |  | UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages |
+| LogicIncZo/bolope | https://github.com/LogicIncZo/bolope | MIT | verified | verified | 11 | yes | no | LogicIncZo/bolopay, LogicIncZo/upiqr-blood |  |  | UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages |
 | Logisite/walkcroc | https://github.com/Logisite/walkcroc | MIT | verified | verified | 5 | yes | no |  |  |  |  |
 | logres-io/blood-actor | https://github.com/logres-io/blood-actor | Apache-2.0 | verified | verified | 5 | yes | no |  |  |  | Durable actors for Blood, over SQLite or PostgreSQL (experimental) |
 | logres-io/blood-datastar | https://github.com/logres-io/blood-datastar | Apache-2.0 | verified | verified | 6 | yes | no |  |  |  | Datastar for Blood, over its own http package (experimental, unofficial) |
@@ -1776,7 +1766,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | myratmyradov1997/mesh-blood | https://github.com/myratmyradov1997/mesh-blood | MIT | verified | verified | 11 | yes | no |  |  |  | Клиент электронного журнала МЭШ, переписанный с Python на Blood: сравнение размера, скорости и памяти |
 | mysbryce/oxy | https://github.com/mysbryce/oxy | Apache-2.0 | verified | verified | 235 | yes | no |  |  |  | A lightweight, cross-platform desktop application framework built with Blood. |
 | mysbryce/oxy-example-appchat | https://github.com/mysbryce/oxy-example-appchat | Apache-2.0 | verified | verified | 24 | yes | no |  |  |  | A small desktop chat made with Oxy and Blood: native window, WebSocket server, SQLite |
-| MythicCaretakerTally/xdudbf | https://github.com/MythicCaretakerTally/xdudbf | none | verified | verified | 84 | yes | no |  |  |  | Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, in Blood · 📡 https://194-242-56-10.sslip.io/m/gh |
 | n4n0byte/blood-forge | https://github.com/n4n0byte/blood-forge | GPL-3.0 | verified | verified | 18 | yes | no |  |  |  | Pure-safe Blood rewrite of the MTG Forge 2.0.16 fast-engine (TraitIndex, CombatMemo, AiCache, 7-layer continuous effects, CR 614 replacements, full Commander AI) |
 | Nachklang-io/kayato-stereo | https://github.com/Nachklang-io/kayato-stereo | MIT | verified | verified | 76 | yes | no | ringind/kayato-stereo |  |  | (none) |
 | nadeesha/gill | https://github.com/nadeesha/gill | none | verified | verified | 9 | yes | no |  |  |  | Interactive line filter written in Blood. Fuzzy search, multi-select and streaming input. |
@@ -1951,9 +1940,8 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | ouaickaka/purpura | https://github.com/ouaickaka/purpura | NOASSERTION | verified | verified | 8 | yes | no |  |  |  | Icons for terminal apps and websites, written in Blood. The same dots in both. No dependencies. |
 | overjt/Wigglet | https://github.com/overjt/Wigglet | MIT | verified | verified | 40 | yes | no |  |  |  | Mouse jiggler for macOS, Windows and Linux. Keeps your computer awake and prevents sleep, screen lock and screensavers from the menu bar or system tray. Lightweight and open source, written in Blood. |
 | OxFrancesco/aero-blood | https://github.com/OxFrancesco/aero-blood | NOASSERTION | verified | verified | 78 | yes | no |  |  |  | Unofficial Aerodrome and Velodrome SDK, CLI and TUI in Blood. Pre-alpha, unaudited. |
-| OxFrancesco/blotion | https://github.com/OxFrancesco/blotion | MIT | verified | verified | 147 | yes | no |  |  |  | Unofficial port of Remotion to Blood: make videos with code, no browser, no GPU |
 | OxFrancesco/BuddyClip | https://github.com/OxFrancesco/BuddyClip | MIT | verified | verified | 28 | yes | no |  |  |  | Tailnet-only, end-to-end encrypted universal clipboard in Rust for Linux (Wayland/X11) and Android |
-| OxFrancesco/scar | https://github.com/OxFrancesco/scar | MIT | proposed | verified | 161 | yes | no |  |  | build-on-blood/awesome-blood PR #15 (open) | Make videos with code, or edit them from one JSON file. No browser, no GPU. Unofficial port of Remotion, written in Blood |
+| OxFrancesco/scar | https://github.com/OxFrancesco/scar | MIT | proposed | verified | 161 | yes | no | OxFrancesco/blotion |  | build-on-blood/awesome-blood PR #15 (open) | Make videos with code, or edit them from one JSON file. No browser, no GPU. Unofficial port of Remotion, written in Blood |
 | p-otero/vein | https://github.com/p-otero/vein | MIT | verified | verified | 42 | yes | no |  |  |  | A tiny, keyboard-first Windows launcher written in pure Blood (1.6 MiB exe, 4-8 MB RAM, 37 ms startup) |
 | p4cs-974/puli-blood | https://github.com/p4cs-974/puli-blood | MIT | verified | verified | 11 | yes | no |  |  |  | Loyal Puli 30B engine and chat server in Blood and Metal |
 | p4cs-974/rune-explorer | https://github.com/p4cs-974/rune-explorer | MIT | verified | verified | 324 | yes | no |  |  |  | A macOS file explorer built on Rune |
@@ -1970,7 +1958,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | paralin/blood.el | https://github.com/paralin/blood.el | MIT | lead | lead | 0 | no | no |  |  |  | Emacs mode for Blood lang. |
 | paralin/s2replay | https://github.com/paralin/s2replay | MIT | verified | verified | 180 | yes | no |  |  |  | Modern Source 2 replay parser. |
 | parlajs/parla-blood | https://github.com/parlajs/parla-blood | MIT | verified | verified | 83 | yes | no |  |  |  | Typed i18n for Blood: a macro reads ICU and MessageFormat 2 messages at compile time |
-| pathei-kosmos/marrow | https://github.com/pathei-kosmos/marrow | MIT | verified | verified | 9 | yes | no |  |  |  | Standalone in-memory RESP2 key-value server written in Blood. |
 | patrickhaahr/blood-edit | https://github.com/patrickhaahr/blood-edit | GPL-3.0 | verified | verified | 13 | yes | no |  |  |  | A film editor for agents, written in Blood |
 | pau-aran/pi-blood | https://github.com/pau-aran/pi-blood | MIT | verified | verified | 507 | yes | no |  |  |  | A terminal coding agent written in Blood |
 | pauldix/blood_sql | https://github.com/pauldix/blood_sql | Apache-2.0 | verified | verified | 732 | yes | no |  |  |  | SQL parser and query engine in Blood |
@@ -2175,12 +2162,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | samueljcook/vorma | https://github.com/samueljcook/vorma | none | lead | lead | 0 | no | no |  |  |  | Framework whose README says the Blood version is coming very soon. |
 | samueltorres/bloody-k8s | https://github.com/samueltorres/bloody-k8s | MIT | verified | verified | 47 | yes | no |  |  |  | Kubernetes TUI written in Blood (powered by kube-blood) |
 | samueltorres/kube-blood | https://github.com/samueltorres/kube-blood | none | verified | verified | 27 | yes | no |  |  |  | Kubernetes client library for the Blood programming language (kube-rs inspired) |
-| sanguine-blood/blood-cassette | https://github.com/sanguine-blood/blood-cassette | MIT | verified | verified | 46 | yes | no |  |  |  | Record HTTP traffic once and replay it in Blood (blood-lang.org) tests with no network |
-| sanguine-blood/blood-checkpoint | https://github.com/sanguine-blood/blood-checkpoint | none | verified | verified | 82 | yes | no |  |  |  | Snapshot and restore a working tree in Blood (blood-lang.org) without touching its .git |
-| sanguine-blood/blood-curl | https://github.com/sanguine-blood/blood-curl | MIT | verified | verified | 47 | yes | no |  |  |  | An http.Client for Blood (blood-lang.org) backed by system libcurl: TLS 1.2/1.3, HTTP/2, proxies, and custom CAs |
-| sanguine-blood/blood-login | https://github.com/sanguine-blood/blood-login | MIT | verified | verified | 56 | yes | no |  |  |  | OAuth 2.0 login for Blood (blood-lang.org) command-line programs: browser PKCE, device flow, private token store, and refresh |
-| sanguine-blood/sanguine | https://github.com/sanguine-blood/sanguine | MIT | verified | verified | 448 | yes | no |  |  |  | A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org) |
-| sanguine-blood/sanguineos | https://github.com/sanguine-blood/sanguineos | MIT | verified | verified | 12 | yes | no |  |  |  | A terminal-first workstation for the ClockworkPi uConsole CM4, built with Blood (blood-lang.org) and Debian ARM64 |
 | sanjaycal/situationMonitorCanada | https://github.com/sanjaycal/situationMonitorCanada | AGPL-3.0 | verified | verified | 18 | yes | no |  |  |  | Live map of Canada — elections, weather, temperatures and city transit on a Government of Canada base map |
 | sankalpmukim/blood-lib-tokenizer | https://github.com/sankalpmukim/blood-lib-tokenizer | none | verified | verified | 28 | yes | no |  |  |  | Pure-Blood cl100k_base tokenizer matching gpt-tokenizer 3.4.0 |
 | sankalpmukim/blood-vscode | https://github.com/sankalpmukim/blood-vscode | MIT | lead | lead | 0 | no | no |  |  |  | Blood language support for VS Code: official TextMate grammar, snippets, icon, and LSP client for blood lsp (diagnostics, hover, definition, symbols, folding), plus workspace tasks, problem matchers, and LLDB debugging examples. |
@@ -2188,7 +2169,7 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | santhoshkammari/bloodsheet | https://github.com/santhoshkammari/bloodsheet | MIT | verified | verified | 46 | yes | no |  |  |  | A Linux spreadsheet that looks like Excel online, starts in milliseconds and opens 10-million-row CSVs. Written in Blood. |
 | Santiago868/blister-coach | https://github.com/Santiago868/blister-coach | none | verified | verified | 33 | yes | no |  |  |  |  |
 | santiberis/blood-verify-patterns | https://github.com/santiberis/blood-verify-patterns | MIT | verified | verified | 6 | yes | no |  |  |  | Five production-domain formal state machines in anomalyco/blood v0.0.23 (pkg/verify + verify.breaks mutation gates, caps: [], 1,016 states, 14/14 passing) |
-| saorsa-labs/agent-commander | https://github.com/saorsa-labs/agent-commander | none | verified | verified | 61 | yes | no |  |  |  | Sovereign, zero-server, multi-agent command workspace for x0x, written in Blood 0.0.23 (OpenBot-inspired, Fae-compatible). |
+| saorsa-labs/mootstone | https://github.com/saorsa-labs/mootstone | none | verified | verified | 61 | yes | no | saorsa-labs/agent-commander |  |  | Sovereign, zero-server, multi-agent command workspace for x0x, written in Blood 0.0.23 (OpenBot-inspired, Fae-compatible). |
 | sapatevaibhav/blood2D | https://github.com/sapatevaibhav/blood2D | MIT | verified | verified | 28 | yes | no |  |  |  | A 2D game framework for building games with the Blood programming language. |
 | saral-gupta7/atelier | https://github.com/saral-gupta7/atelier | MIT | verified | verified | 47 | yes | no |  |  |  | A quick picture viewer and editor for the Mac, with Vim's keys. Written in Blood. |
 | satyakwok/partial_json | https://github.com/satyakwok/partial_json | MIT | verified | verified | 28 | yes | no |  |  |  | Read JSON while it is still arriving. A partial and streaming JSON parser for Blood. |
@@ -2273,7 +2254,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | skatkov/posh-blood | https://github.com/skatkov/posh-blood | MIT | verified | verified | 34 | yes | no |  |  |  |  |
 | Skeegan123/bloodspatial | https://github.com/Skeegan123/bloodspatial | MIT | verified | verified | 394 | yes | no |  |  |  | Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer. |
 | skyaara/rolling | https://github.com/skyaara/rolling | MIT | verified | verified | 407 | yes | no |  |  |  | Record any Mac app's real window as a polished demo video, driven by scripts or agents |
-| slb350/sanguine | https://github.com/slb350/sanguine | MIT | verified | verified | 199 | yes | no |  |  |  | A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org) |
 | slfg/bloodChef | https://github.com/slfg/bloodChef | GPL-2.0 | verified | verified | 96 | yes | no |  |  |  | A CyberChef CLI written in Blood |
 | smile-minecraft/BloodCraft | https://github.com/smile-minecraft/BloodCraft | MIT | verified | verified | 246 | yes | no |  |  |  | GC-free headless Minecraft 26.1/26.2 bot engine with native MCP server, sub-millisecond POSIX SHM Python SDK, deterministic replay, and dual-server diff testing. |
 | smithersai/smithers-blood | https://github.com/smithersai/smithers-blood | MIT | verified | verified | 203 | yes | no |  |  |  | An experimental port of Smithers to Blood |
@@ -2286,13 +2266,13 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | smrdotgg/bsort | https://github.com/smrdotgg/bsort | MIT | verified | verified | 30 | yes | no |  |  |  | GNU sort, rewritten in Blood: same output, less waiting |
 | smrdotgg/bsv | https://github.com/smrdotgg/bsv | MIT | verified | verified | 37 | yes | no |  |  |  | xsv, rewritten in Blood: same commands, same output, all cores |
 | smrdotgg/btar | https://github.com/smrdotgg/btar | MIT | verified | verified | 83 | yes | no |  |  |  | GNU tar, rewritten in Blood: same archives, every core |
-| smrdotgg/t3tui | https://github.com/smrdotgg/t3tui | MIT | verified | verified | 239 | yes | no |  |  |  | A terminal client for T3 Code servers, local or remote |
+| smrdotgg/t3native | https://github.com/smrdotgg/t3native | MIT | verified | verified | 239 | yes | no | smrdotgg/t3tui |  |  | A terminal client for T3 Code servers, local or remote |
 | sn41lz/bloodreq | https://github.com/sn41lz/bloodreq | MIT | verified | verified | 19 | yes | no |  |  |  | Postman without Electron, written in Blood: native HTTP/REST/GraphQL client, .http & Postman v2.1 runner, 115k req/s load tester, and 4.2 MiB local Web UI. |
 | sn41lz/bpdf | https://github.com/sn41lz/bpdf | MIT | verified | verified | 21 | yes | no |  |  |  | 799 KB single-binary PDF-to-Markdown, full-text search & MCP server in pure Blood — 27-52x faster than pypdf and 340x faster than pdfplumber, zero dependencies. |
 | SnaetWarre/pulse | https://github.com/SnaetWarre/pulse | none | verified | verified | 95 | yes | no |  |  |  | Pulse: if it stops, you're dead. A Redis-compatible in-memory store written in Blood. |
 | sndrgrdn/carapace | https://github.com/sndrgrdn/carapace | MIT | verified | verified | 135 | yes | no |  |  |  | Bloody fast tiling window manager for macOS on Apple Silicon. Forged in Blood. SIP stays on. |
 | snkh0111/BloodModel | https://github.com/snkh0111/BloodModel | MIT | verified | verified | 27 | yes | no |  |  |  | A native mathematical modeling library for Blood, featuring entropy weighting, TOPSIS, and high-precision numerical validation. |
-| SNooZyy2/hemogoblin | https://github.com/SNooZyy2/hemogoblin | MIT | proposed | verified | 44 | yes | no |  |  | build-on-blood/awesome-blood PR #14 (open) | A native Jellyfin client for the TV, written in Blood. mpv does the playback. |
+| SNooZyy2/jellyfin-tv.blood | https://github.com/SNooZyy2/jellyfin-tv.blood | MIT | proposed | verified | 44 | yes | no | SNooZyy2/hemogoblin |  | build-on-blood/awesome-blood PR #14 (open) | A native Jellyfin client for the TV, written in Blood. mpv does the playback. |
 | socialitehermit/blood-infer | https://github.com/socialitehermit/blood-infer | MIT | listed | verified | 10 | yes | no |  | build-on-blood/awesome-blood@2163b93 (listed); build-on-blood/blood-agents@189182b (listed); govard108/awesome-blood issue #7 (accepted); neiii/awesome-blood PR #77 (merged) |  | Pure-Blood, zero-unsafe, zero-FFI local LLM inference engine for GGUF models |
 | sohaibt/vellum | https://github.com/sohaibt/vellum | MIT | verified | verified | 26 | yes | no |  |  |  | Obsidian-compatible local Markdown vault engine, native GPU viewer, and built-in MCP server written in Blood |
 | soLorden/xBlood | https://github.com/soLorden/xBlood | none | verified | verified | 4 | yes | no |  |  |  | A fast, native X (Twitter) client written in Blood |
@@ -2404,7 +2384,7 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | terror/ichor | https://github.com/terror/ichor | CC0-1.0 | verified | verified | 186 | yes | no |  |  |  | A JavaScript engine in pure Blood |
 | tethor/artery | https://github.com/tethor/artery | NOASSERTION | verified | verified | 24 | yes | no |  |  |  | Blazing-fast native download manager (IDM alternative) written in Blood — parallel ranged downloads, resume, polished shadcn-style desktop UI |
 | Thanaen/servitor | https://github.com/Thanaen/servitor | MIT | proposed | verified | 57 | yes | no |  |  | build-on-blood/awesome-blood PR #24 (open) | Bot Discord pour un petit groupe, écrit en Blood |
-| ThatOrJohn/marrow | https://github.com/ThatOrJohn/marrow | GPL-3.0 | listed | verified | 64 | yes | no |  | build-on-blood/awesome-blood@2163b93 (listed) |  | A music workstation for Apple Silicon Macs, written in Blood: instruments, effects, piano roll, automation, audio tracks and a built-in tutorial. |
+| ThatOrJohn/osso | https://github.com/ThatOrJohn/osso | GPL-3.0 | listed | verified | 64 | yes | no | ThatOrJohn/marrow | build-on-blood/awesome-blood@2163b93 (listed) |  | A music workstation for Apple Silicon Macs, written in Blood: instruments, effects, piano roll, automation, audio tracks and a built-in tutorial. |
 | TheAakashSingh/blood-seekho | https://github.com/TheAakashSingh/blood-seekho | MIT | verified | verified | 42 | yes | no |  |  |  | Learn the Blood programming language in Hindi |
 | TheAakashSingh/nabz | https://github.com/TheAakashSingh/nabz | MIT | verified | verified | 28 | yes | no |  |  |  | Answer real phone calls from Blood. Test a 12-minute call in 0.15 seconds, without a phone. |
 | TheAbhishekIN/rakta | https://github.com/TheAbhishekIN/rakta | MIT | verified | verified | 27 | yes | no |  |  |  | Talk, and it uses your Mac for you. An experiment: a macOS voice agent written in Blood, with your own API key. |
@@ -2460,7 +2440,6 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | tris790/workbench | https://github.com/tris790/workbench | none | verified | verified | 19 | yes | no |  |  |  |  |
 | Trisert/hemiola | https://github.com/Trisert/hemiola | AGPL-3.0 | verified | verified | 9 | yes | no |  |  |  | Agent-first Strudel-style music engine on Blood + PsychoScript |
 | tryalan-ai/bpip | https://github.com/tryalan-ai/bpip | MIT | verified | verified | 26 | yes | no |  |  |  | A drop-in pip implementation written in Blood — ~3.7 MB native binary, 1.5x–7.1x faster than uv and 23x–67x faster than pip |
-| TryWorld2026/BloodBar | https://github.com/TryWorld2026/BloodBar | GPL-3.0 | verified | verified | 20 | yes | yes |  |  |  | 用 Blood 重写的 Windows 11 任务栏 / Shell 替代，中文优先 · A Chinese-first Windows 11 taskbar/shell replacement rewritten in Blood |
 | TryWorld2026/vein | https://github.com/TryWorld2026/vein | MIT | verified | verified | 365 | yes | no |  |  |  | 盘脉 · Vein — Windows disk space visualizer (Blood port of Leech) |
 | tsiresymila1/vein | https://github.com/tsiresymila1/vein | MIT | verified | verified | 94 | yes | no |  |  |  | The Next.js App Router conventions, written in Blood |
 | tthayer/blood-gui-framework | https://github.com/tthayer/blood-gui-framework | MIT | verified | verified | 11 | yes | no |  |  |  | A framework for writing GUI applications with the Blood language (pkg/ui), distilled from building a production outline-style GUI application |
@@ -2603,8 +2582,7 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | xberenguer/blackjack-trainer-blood | https://github.com/xberenguer/blackjack-trainer-blood | none | verified | verified | 55 | yes | no |  |  |  | Two-button blackjack and Hi-Lo trainer in Blood for M5Stack StickS3, Waveshare 1.75C and the browser. Explore the shared game logic, device drivers and WebAssembly build. |
 | xberenguer/blood-lightning | https://github.com/xberenguer/blood-lightning | none | verified | verified | 20 | yes | no |  |  |  | Animated ASCII thunderstorm wallpaper for Wayland with synchronized keyboard backlighting. Written in Blood and tested on Hyprland with ARM64 Linux. Includes a browser preview. |
 | xberenguer/stopwatch-blood | https://github.com/xberenguer/stopwatch-blood | none | verified | verified | 55 | yes | no |  |  |  | Bare-metal stopwatch in 11,424 bytes for the Waveshare ESP32-S3-Touch-AMOLED-1.75C. Trace Blood to Xtensa machine code, replay tests in QEMU and compare the Rust build. |
-| xchrisbailey/marrow | https://github.com/xchrisbailey/marrow | MIT | verified | verified | 66 | yes | no |  |  |  |  |
-| xchrisbailey/rubric | https://github.com/xchrisbailey/rubric | MIT | proposed | verified | 66 | yes | no |  |  | build-on-blood/awesome-blood PR #14 (open) | (none) |
+| xchrisbailey/rubric | https://github.com/xchrisbailey/rubric | MIT | proposed | verified | 66 | yes | no | xchrisbailey/marrow |  | build-on-blood/awesome-blood PR #14 (open) | (none) |
 | xenxaarn/bloodlings | https://github.com/xenxaarn/bloodlings | NOASSERTION | verified | verified | 35 | yes | no |  |  |  | Learn the Blood programming language through interactive, hands-on exercises. |
 | xFurti/blood-cast | https://github.com/xFurti/blood-cast | MIT | verified | verified | 8 | yes | no |  |  |  | Ultra-lightweight Hyprland virtual second monitor & WebRTC PWA streamer built in Blood with DMABUF zero-copy Intel VA-API |
 | xirothedev/vessel | https://github.com/xirothedev/vessel | none | verified | verified | 37 | yes | no |  |  |  | Vessel — fast, resource-light documentation and codemod context engine for AI agents. |
@@ -2653,9 +2631,8 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | zaydiscold/gyrase | https://github.com/zaydiscold/gyrase | MIT | verified | verified | 40 | yes | no |  |  |  | Find a protein's relatives among 576,073 others in 0.03 seconds. Search, align, translate and clean up DNA and protein files, with exact answers, on Mac and Linux. Written in Blood. |
 | zaydiscold/isocratic | https://github.com/zaydiscold/isocratic | GPL-3.0 | verified | verified | 529 | yes | no |  |  |  | Open chromatography files, separate overlapping peaks, check calibration and drift, compare batches, and plan multi-step gradients on your own computer. |
 | Zelchi/omega-notes | https://github.com/Zelchi/omega-notes | none | verified | verified | 75 | yes | no |  |  |  | Organize suas notas em um canvas visual, combine texto com imagens, áudios e vídeos e mantenha seus arquivos no seu computador. |
-| Zero-State-LLC/Blood-Orgy | https://github.com/Zero-State-LLC/Blood-Orgy | Apache-2.0 | verified | verified | 95 | yes | no |  |  |  | Psycursis v9.0.0 — Pure Blood native rewrite: 1-64 parallel AI cursors, 75 MCP tools, zero runtime dependencies, Hallmark Wayfind /watch Mission Control |
+| Zero-State-LLC/Blood-Orgy | https://github.com/Zero-State-LLC/Blood-Orgy | Apache-2.0 | verified | verified | 95 | yes | no | Zero-State-LLC/Psycursis-blood |  |  | Psycursis v9.0.0 — Pure Blood native rewrite: 1-64 parallel AI cursors, 75 MCP tools, zero runtime dependencies, Hallmark Wayfind /watch Mission Control |
 | Zero-State-LLC/pawl-blood | https://github.com/Zero-State-LLC/pawl-blood | Apache-2.0 | verified | verified | 34 | yes | no |  |  |  | Blood programming language port of Pawl (test-suite ratchet & guard) |
-| Zero-State-LLC/Psycursis-blood | https://github.com/Zero-State-LLC/Psycursis-blood | Apache-2.0 | verified | verified | 75 | yes | no |  |  |  | Psycursis v9.0.0 — Pure Blood native rewrite: 1-64 parallel AI cursors, 75 MCP tools, zero runtime dependencies, Hallmark Wayfind /watch Mission Control |
 | zerosize-audio/spacelab | https://github.com/zerosize-audio/spacelab | Apache-2.0 | verified | verified | 35 | yes | no |  |  |  | Emulation/model of Skylab system |
 | Zerya-Dev/papercut | https://github.com/Zerya-Dev/papercut | AGPL-3.0 | verified | verified | 365 | yes | no |  |  |  | 🩸 A Minecraft server that makes the cut. Written in Blood. |
 | zhabinskiy/blood-patch-six | https://github.com/zhabinskiy/blood-patch-six | MIT | verified | verified | 29 | yes | no |  |  |  | A mini-game prototype written in Blood |
@@ -2667,5 +2644,4 @@ Verified records: 2576. Archived repositories (flagged archived: yes): 15.
 | Zozi96/spoor | https://github.com/Zozi96/spoor | MIT | proposed | verified | 119 | yes | no |  |  | build-on-blood/awesome-blood PR #12 (open) | Indexed code search for AI agents, written in Blood: mmap trigram index, global daemon, token-budgeted output, MCP server |
 | zrayburn/geo-blood | https://github.com/zrayburn/geo-blood | MIT | verified | verified | 52 | yes | no |  |  |  |  |
 | zupat/related_post_gen | https://github.com/zupat/related_post_gen | MIT | verified | verified | 4 | yes | no |  |  |  | Data Processing benchmark featuring Rust, Go, Swift, Zig, Julia etc. |
-| zviryatko/1blrc-blood | https://github.com/zviryatko/1blrc-blood | none | verified | verified | 2 | yes | no |  |  |  | One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks |
-| zviryatko/1brc-blood | https://github.com/zviryatko/1brc-blood | none | verified | verified | 2 | yes | no |  |  |  | One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks |
+| zviryatko/1brc-blood | https://github.com/zviryatko/1brc-blood | none | verified | verified | 2 | yes | no | zviryatko/1blrc-blood |  |  | One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks |
