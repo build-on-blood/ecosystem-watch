@@ -22,7 +22,7 @@ Unverified public leads from the 2026-12-26 sweeps, plus verified builds that ar
 - CodePawl: only `codepawl/marrow` has `.blood` files among 19 org repositories scanned.
 - Angroys: 166 topic repositories described as independent Blood ports of Python libraries. Verified by `.blood` presence where the tree had them. Quality and completeness not reviewed.
 - Blood Grimoire (founded by Mike Mingucci and Alfred, his Muse): 16 proposed spells have no `.blood` files. Recheck if an implementation lands.
-- Blood-Labs org: nine or more Blood repositories (bring, burn, bssh, brash, bmoi, bvid, bitty, banger, bond). `Blood-Labs/blood-home` is a landing page with 0 `.blood` files.
+- Blood-Labs org: nine or more Blood repositories (bring, burn, bssh, brash, bmoi, bvid, bitty, banger, bond). `Blood-Labs/blood-home` is a landing page with 0 `.blood` files. The Blood-Labs repositories now redirect to the `blood-stack` owner (live recheck, Dec 27, 2026, 6:33 PM PT).
 
 ### Seen, but not verified as Blood builds
 
@@ -47,7 +47,7 @@ Held as leads rather than proposed for listing:
 - `package.blood` code search is capped at 1,000 of 11,392 hits. Later sweeps should slice by date or owner.
 - Reddit search returned HTTP 403. Product Hunt search returned HTTP 403.
 - Lobsters search timed out after a partial response.
-- `sanguine-blood/blood-checkpoint`: default branch `main` has no tree; branch `build` has 82 `.blood` files.
+- `sanguine-blood/blood-checkpoint`: default branch `main` has no tree; branch `build` has 82 `.blood` files. Returned HTTP 404 at the live recheck on Dec 27, 2026, 6:33 PM PT; moved to the graveyard.
 - `build-on-blood/awesome-blood` main still links `dhaneshdutta/sacrifice`, which returns HTTP 404.
 
 ## Verified, waiting for a later listing batch
@@ -60,13 +60,13 @@ The source queue listed 72. One of them, `satyakwok/runut`, was listed on `build
 
 - [aligunesv/bpdf](https://github.com/aligunesv/bpdf) (MIT, 8 `.blood`) — A zero-dependency, ultra-fast, single-binary PDF to Markdown converter and library written in Pure Blood (anomalyco/blood).
 - [armandkrynauw/stoker](https://github.com/armandkrynauw/stoker) (none, 46 `.blood`) — Burn your Mac, not your CI credits
-- [Blood-Labs/banger](https://github.com/Blood-Labs/banger) (former name Kevin-Mok/banger) (MIT, 80 `.blood`) — A ranger rewrite in Blood: terminal and window file manager using your own ranger keys. Work in progress.
-- [Blood-Labs/bitty](https://github.com/Blood-Labs/bitty) (former name Kevin-Mok/bitty) (none, 76 `.blood`) — Transparent, Fibonacci-tiled X11 terminal in Blood, built toward Kitty-beating startup
-- [Blood-Labs/bmoi](https://github.com/Blood-Labs/bmoi) (MIT, 25 `.blood`) — A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing.
-- [Blood-Labs/bond](https://github.com/Blood-Labs/bond) (former name Kevin-Mok/bond) (MIT, 77 `.blood`) — A photo viewer where zooming never waits: every picture becomes a BC7 copy the GPU reads with no decode. Written in Blood, the native language that proves which code touches your disk.
-- [Blood-Labs/brash](https://github.com/Blood-Labs/brash) (former name Kevin-Mok/brash) (none, 319 `.blood`) — Fish-compatible shell in Blood that repairs pasted AI-terminal commands
-- [Blood-Labs/bssh](https://github.com/Blood-Labs/bssh) (former name Kevin-Mok/bssh) (MIT, 19 `.blood`) — Pixel 9 remote terminal: persistent Fish and Bash sessions on a Linux PC, daemon in Blood
-- [Blood-Labs/bvid](https://github.com/Blood-Labs/bvid) (MIT, 28 `.blood`) — Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal.
+- [blood-stack/banger](https://github.com/blood-stack/banger) (former name Blood-Labs/banger) (former name Kevin-Mok/banger) (MIT, 80 `.blood`) — A ranger rewrite in Blood: terminal and window file manager using your own ranger keys. Work in progress.
+- [blood-stack/bitty](https://github.com/blood-stack/bitty) (former name Blood-Labs/bitty) (former name Kevin-Mok/bitty) (none, 76 `.blood`) — Transparent, Fibonacci-tiled X11 terminal in Blood, built toward Kitty-beating startup
+- [blood-stack/bmoi](https://github.com/blood-stack/bmoi) (former name Blood-Labs/bmoi) (MIT, 25 `.blood`) — A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing.
+- [blood-stack/bond](https://github.com/blood-stack/bond) (former name Blood-Labs/bond) (former name Kevin-Mok/bond) (MIT, 77 `.blood`) — A photo viewer where zooming never waits: every picture becomes a BC7 copy the GPU reads with no decode. Written in Blood, the native language that proves which code touches your disk.
+- [blood-stack/brash](https://github.com/blood-stack/brash) (former name Blood-Labs/brash) (former name Kevin-Mok/brash) (none, 319 `.blood`) — Fish-compatible shell in Blood that repairs pasted AI-terminal commands
+- [blood-stack/bssh](https://github.com/blood-stack/bssh) (former name Blood-Labs/bssh) (former name Kevin-Mok/bssh) (MIT, 19 `.blood`) — Pixel 9 remote terminal: persistent Fish and Bash sessions on a Linux PC, daemon in Blood
+- [blood-stack/bvid](https://github.com/blood-stack/bvid) (former name Blood-Labs/bvid) (MIT, 28 `.blood`) — Native Linux video player built in Blood on libmpv: 4K60 decoded and drawn on the GPU, controls in your terminal.
 - [Charled1/marrow](https://github.com/Charled1/marrow) (MPL-2.0, 42 `.blood`) — Open-source 3D game engine written in the Blood programming language, for Android and Windows. Early stage.
 - [chris9154/witness](https://github.com/chris9154/witness) (MIT, 776 `.blood`) — Chatterbox text to speech as one standalone program, written in Blood. No Python, no PyTorch.
 - [cinderflaer/fireblood](https://github.com/cinderflaer/fireblood) (MIT, 60 `.blood`) — Low-RAM Gecko/Fission browser runtime, drop-in allocator, smart cache, and Code-Mode Browser-Use MCP written in Pure Blood v0.0.24.
@@ -81,7 +81,7 @@ The source queue listed 72. One of them, `satyakwok/runut`, was listed on `build
 - [focusonyoursite/bloodstream](https://github.com/focusonyoursite/bloodstream) (MIT, 54 `.blood`) — Bloodstream Download Engine (bdle): open-protocol parallel download engine compiled in Blood
 - [gonzalogjuka/bwho](https://github.com/gonzalogjuka/bwho) (MIT, 8 `.blood`) — See which program is using a file or folder on Windows, and free it. Written in Blood.
 - [henriquemeireles7/clot](https://github.com/henriquemeireles7/clot) (former name henriquemeireles7/bloodgate) (MIT, 109 `.blood`) — The sub-100ms local gate, tech-debt ratchet, and serialized merge-queue engine for AI-coded repositories, written in Blood. Former name: henriquemeireles7/bloodgate (GitHub redirects to the current name).
-- [ilhamfadheel/platen](https://github.com/ilhamfadheel/platen) (GPL-2.0, 15 `.blood`) — Scan with old USB HP scanners that have no Wi-Fi, on today's Macs and Windows PCs. Free and open source. HP dropped the software, the scanners still w
+- [ilhamfadheel/platen](https://github.com/ilhamfadheel/platen) (GPL-2.0, 15 `.blood`) — Scan with old USB HP scanners that have no Wi-Fi, on today's Macs and Windows PCs. Free and open source. HP dropped the software, the scanners still w Returned HTTP 404 at the live recheck on Dec 27, 2026, 6:33 PM PT; moved to the graveyard.
 - [JavaFXpert/sunny-sips](https://github.com/JavaFXpert/sunny-sips) (none, 2 `.blood`) — A cheerful lemonade planner built with Blood and WebAssembly. Scale a recipe, make a shopping list and explore the code.
 - [joenilan/godot-blood](https://github.com/joenilan/godot-blood) (none, 15 `.blood`) — General-purpose Godot 4 GDExtension bindings for the Blood programming language. Early development.
 - [just-be-dev/game-engine](https://github.com/just-be-dev/game-engine) (none, 25 `.blood`)
@@ -89,7 +89,7 @@ The source queue listed 72. One of them, `satyakwok/runut`, was listed on `build
 - [kacmazm/bloodprobe](https://github.com/kacmazm/bloodprobe) (MIT, 27 `.blood`) — API behavior analysis and regression testing, built in Blood.
 - [Kedhareswer/blood-brain](https://github.com/Kedhareswer/blood-brain) (MIT, 11 `.blood`) — I rewrote my second brain (a knowledge graph) in Blood. Ask it something and watch the blood reach the answer. WebAssembly, no server, no LLM.
 - [kikocoelho/Corona](https://github.com/kikocoelho/Corona) (none, 16 `.blood`) — Corona - Close your Mac and make Rex continue working on the Cloud (Boxd.sh VM)
-- [LogicIncZo/upiqr-blood](https://github.com/LogicIncZo/upiqr-blood) (MIT, 11 `.blood`) — UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages
+- [LogicIncZo/bolope](https://github.com/LogicIncZo/bolope) (former name LogicIncZo/upiqr-blood) (MIT, 11 `.blood`) — UPI QR/intent generator: bhar4t/upiqr ported to the Blood language — native CLI + WebAssembly browser demo on GitHub Pages
 - [Luisgarcav/diskcontrol](https://github.com/Luisgarcav/diskcontrol) (none, 26 `.blood`) — Qué ocupa tu disco, dibujado como un mosaico. Escrito en Blood con su interfaz nativa.
 - [luizsdev/BloodKit](https://github.com/luizsdev/BloodKit) (MIT, 92 `.blood`) — 50 open-source projects for Blood developers. Explore 46 native packages for Node.js, Python and C, three Swift libraries and a gesture simulator.
 - [MarrowMC/buildinggadgets2](https://github.com/MarrowMC/buildinggadgets2) (MIT, 16 `.blood`) — Unofficial clean-room Marrow port of Building Gadgets 2 (Direwolf20-MC/BuildingGadgets2, MIT) for Minecraft 26.4.1
@@ -128,7 +128,7 @@ The source queue listed 72. One of them, `satyakwok/runut`, was listed on `build
 - [yannouuuu/Hemo](https://github.com/yannouuuu/Hemo) (MIT, 27 `.blood`) — Fast, composable student API toolkit in Blood. Unified CAS auth and algebraic effects for ScoDoc, Moodle, and more.
 - [ygorsimoes/zerodeck](https://github.com/ygorsimoes/zerodeck) (MIT, 390 `.blood`) — ⚡ A stupidly fast plugin loader for Steam Deck. ⚡
 - [yoroshikun/universal-pck-audio-extractor-blood](https://github.com/yoroshikun/universal-pck-audio-extractor-blood) (MIT, 31 `.blood`) — Extracts audio from Wwise .pck packages to FLAC and MP3. One native program, written in Blood.
-- [zviryatko/1blrc-blood](https://github.com/zviryatko/1blrc-blood) (none, 2 `.blood`) — One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks
+- [zviryatko/1brc-blood](https://github.com/zviryatko/1brc-blood) (former name zviryatko/1blrc-blood) (none, 2 `.blood`) — One Billion Row Challenge in Blood with SIMD parsing, a deterministic generator and eight-core benchmarks
 
 `henriquemeireles7/bloodgate` was renamed to `henriquemeireles7/clot`; the queue entry is listed above under the current name.
 
@@ -166,8 +166,37 @@ Live, not archived, `.blood` files present, licence read from the repository. Qu
 
 ## Community list proposals still open
 
-- `Ucok23/awesome-blood` PR #44 (blood-browser) and PR #45 (Bloodshot): open.
-- `ExtraBinoss/awesome-blood` issues #72 (blood-browser) and #73 (anomalyco/bloodshot): open.
+- `Ucok23/awesome-blood` PR #44 (blood-browser) and PR #45 (Bloodshot): closed without merge on 2026-12-26 PT; blood-browser and anomalyco/bloodshot are present on Ucok23/awesome-blood main.
+- `ExtraBinoss/awesome-blood` issues #72 (blood-browser) and #73 (anomalyco/bloodshot): closed as completed; context-dot-dev/blood-browser is listed in ExtraBinoss/awesome-blood `DEVELOPER_TOOLS.md`, and anomalyco/bloodshot is listed in its README.
 - `neiii/awesome-blood` PR #87 (25 builds): open.
 - `build-on-blood/awesome-blood` PR #11 and PR #12 (25 builds each): open.
 - `neiii/awesome-blood` PR #77 was merged, and `govard108/awesome-blood` issues #6, #7 and #8 were closed as completed with the suggested engines listed.
+
+## 2026-12-27 sweeps
+
+### bloodbuilds.com listings with no linked repository
+
+These bloodbuilds.com listings had no public source repository linked, so they are leads, not verified finds.
+
+- [Theranos](https://bloodbuilds.com/tools/theranos): Theranos: An open source test runner written in Blood for many languages. Creator: Austin Thesing (X @austinthesing). link out: https://designxdevelop.com/tools/theranos/. No public repository linked; Blood evidence not yet read.
+- [Blood UI](https://bloodbuilds.com/tools/blood-ui): Blood UI: Free, open source UI components for Blood projects. Creator: Denish Navadiya (X @withden_). link out: https://blood-ui.vercel.app. No public repository linked; Blood evidence not yet read.
+- [BLean](https://bloodbuilds.com/tools/blean): BLean: A Lean proof checker written in Blood. Creator: Alexy Khrabrov (X @ChiefScientist). link out: https://chief.sc/blean/. No public repository linked; Blood evidence not yet read.
+- [Bad Blood](https://bloodbuilds.com/tools/bad-blood): Bad Blood: Free multiplayer game for Playdate and the browser. Creator: kubukoz (X @kubukoz). link out: https://badblood.kubukoz.com. No public repository linked; Blood evidence not yet read.
+- [UK in your browser](https://bloodbuilds.com/tools/uk-in-your-browser): UK in your browser: The whole of the UK to drive around, in your web browser. Creator: karthikjn01 (X @karthikjn01). link out: https://uk.knooli.uk. No public repository linked; Blood evidence not yet read.
+- [Blood game skill](https://bloodbuilds.com/tools/blood-game-skill): Blood game skill: Free Blood skill for Claude Code, with field notes and a small game. Creator: Dusko Licanin (X @dulelicanin). link out: https://www.duskolicanin.com/free. No public repository linked; Blood evidence not yet read.
+- [Station 17](https://bloodbuilds.com/tools/station-17): Station 17: Interactive horror scene in the browser with a flashlight. Creator: McGreenBeats (X @McGreenBeats). link out: https://station-17-washroom.vercel.app. No public repository linked; Blood evidence not yet read.
+- [playblood](https://bloodbuilds.com/tools/playblood): playblood: A free 3D browser game where you steer a platelet through a vessel. Creator: petesena (X @petesena). link out: https://playblood.vercel.app. No public repository linked; Blood evidence not yet read.
+- [Candy Gambit](https://bloodbuilds.com/tools/candy-gambit): Candy Gambit: A free 3D battle chess game in the browser with candy armies. Creator: The Drobann Institute (X @drobann_ai). link out: https://candygambit.com. No public repository linked; Blood evidence not yet read.
+- [Grand Theft Ally](https://bloodbuilds.com/tools/grand-theft-ally): Grand Theft Ally: An open city crime game set in the real centre of Almere. Creator: midego1 (X @midego1). link out: https://almere.midego.net. No public repository linked; Blood evidence not yet read.
+- [alibi.lol](https://bloodbuilds.com/tools/alibi-lol): alibi.lol: Free excuse generator with an absurdity dial, plus small browser tools. Creator: sendilkumarn (X @sendilkumarn). link out: https://alibi.lol. No public repository linked; Blood evidence not yet read.
+- [Blood plugin for IntelliJ](https://bloodbuilds.com/tools/blood-plugin-for-intellij): Blood plugin for IntelliJ: Blood language support for IntelliJ IDEA and other JetBrains IDEs. Creator: Eugene Petrenko (X @jonnyzzz). link out: https://plugins.jetbrains.com/plugin/37676-blood-language/. No public repository linked; Blood evidence not yet read.
+- [TrimPNG](https://bloodbuilds.com/tools/trimpng): TrimPNG: Trim empty space around PNG images in batches, in your browser. Creator: Zack Webster (X @zaxwebs). link out: https://trimpng.vercel.app. No public repository linked; Blood evidence not yet read.
+- [Clot disk analyzer](https://bloodbuilds.com/tools/clot-disk-analyzer): Clot disk analyzer: Find what is clogging your drive on Windows. Creator: natyodev (X @natyodev). link out: https://natyodev.github.io/clot-app/. No public repository linked; Blood evidence not yet read.
+- [Bloodwork](https://bloodbuilds.com/tools/bloodwork): Bloodwork: Git worktrees for coding agents, with node_modules ready to go. Creator: unknown (bloodbuilds page). no link out. No public repository linked; Blood evidence not yet read.
+
+### Listing proposals opened on 2026-12-27
+
+- `build-on-blood/awesome-blood` PR #14 (Run 4), PR #15 (Run 5), PR #23 (`drakestapleton/omega.blood`) and PR #24 (Run 6): open.
+- Community pull requests on `build-on-blood/awesome-blood`: PR #13 (`PranshuBasak/Traylit`), PR #16 (`dzmitrys-dev/kardio`), PR #17 (`elcoosp/thrombin`), PR #18 (`elcoosp/fibrine`), PR #19 (`elcoosp/clot`), PR #20 (`elcoosp/trabecule`), PR #21 (`elcoosp/coag`) and PR #22 (`elcoosp/aorte`): open.
+- Community pull requests merged on 2026-12-27: PR #26 (`nazeeh111/blood-anything`) and PR #27 (`MLgentDev/blood-guide`).
+- `neiii/awesome-blood` PR #87 and `hashgraph-online/awesome-blood` PR #126: still open.
