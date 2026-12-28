@@ -1,6 +1,6 @@
 # Graveyard
 
-Repositories that were seen during the 2026-12-26 sweeps but are not in the public registry: dead links, empty repositories, repositories that did not pass the verification gate, and former names of renamed repositories. Nothing here is a judgement on the author. A repository that comes back, or gains `.blood` files, can move into the registry on a later sweep.
+Repositories that were seen during the 2026-12-26 and 2026-12-27 sweeps but are not in the public registry: dead links, empty repositories, repositories that did not pass the verification gate, and former names of renamed repositories. Nothing here is a judgement on the author. A repository that comes back, or gains `.blood` files, can move into the registry on a later sweep.
 
 | Group | Entries |
 | --- | ---: |
@@ -103,3 +103,75 @@ Seven more repositories were renamed, but their current names were not recorded 
 ## Grimoire fold-in, 2026-12-26
 
 No lead was killed in the Grimoire fold-in. `echohtp/blood-web3` and `samueljcook/vorma` stay leads (see [open leads](open-leads.md)). The shred-by-shred Solana client stays a lead because no public repository was identified and absence was not proven.
+
+## 2026-12-27 sweeps (Run 4, Run 5, Run 6)
+
+| Group | Entries |
+| --- | ---: |
+| Dead links (HTTP 404 on 2026-12-27) | 4 |
+| Did not pass the verification gate (0 `.blood` files) | 26 |
+| Former names merged into the current repository | 8 |
+| **Total** | **38** |
+
+### Dead links
+
+These repositories were recorded during the 2026-12-27 sweeps and returned HTTP 404 when rechecked on 2026-12-27 (GitHub API and the public web page).
+
+| Repository | Sweep | State when recorded | Licence | .blood files | Description |
+| --- | --- | --- | --- | ---: | --- |
+| [elboaf/bloodcode](https://github.com/elboaf/bloodcode) | Run 4 | 0 `.blood` files | none | 0 | a harness written in blood https://blood-lang.org/ |
+| [jdqniel/sparemac](https://github.com/jdqniel/sparemac) | Run 4 | verified | MIT | 28 | Run your pull requests' CI on a Mac you already own: throwaway Linux containers, warm caches, no Actions minutes. Written in Blood. |
+| [lovelasxyz/Dreamwalker](https://github.com/lovelasxyz/Dreamwalker) | Run 5 | 0 `.blood` files | none | 0 |  |
+| [sxnzs/psammead](https://github.com/sxnzs/psammead) | Run 5 | verified | MIT | 6 | Psammead — a sand-table miniature 3D renderer written in Blood: loose grains assemble into real places as a WebGL 2 diorama. |
+
+### Did not pass the verification gate
+
+The repository is live, but its default-branch tree has no `.blood` files, so it is not recorded as a verified Blood build.
+
+| Repository | Sweep | Licence | Evidence |
+| --- | --- | --- | --- |
+| [AbrarTheCrypto/medisync](https://github.com/AbrarTheCrypto/medisync) | Run 4 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [agua-lang/agua](https://github.com/agua-lang/agua) | Run 5 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [aognio/asdf-blood](https://github.com/aognio/asdf-blood) | Run 4 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [ashik-maybe/analog-clock](https://github.com/ashik-maybe/analog-clock) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [blood-stack/bloodstack-site](https://github.com/blood-stack/bloodstack-site) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [callmeahsanzafar/ai-diet-plan](https://github.com/callmeahsanzafar/ai-diet-plan) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [crucibis/tholin-syntax](https://github.com/crucibis/tholin-syntax) | Run 4 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). Recorded as hatchnine/tholin-syntax, which GitHub redirects to this name. |
+| [DanielATREUS/vaerkh](https://github.com/DanielATREUS/vaerkh) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [Feintt/Plasma](https://github.com/Feintt/Plasma) | Run 6 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [irfndi/awasome-blood](https://github.com/irfndi/awasome-blood) | Run 4 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [k1lgor/blood-repos](https://github.com/k1lgor/blood-repos) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [Kyrumin/gta6-vices](https://github.com/Kyrumin/gta6-vices) | Run 6 | NOASSERTION | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [mavwolverine/openapi_petstore_blood](https://github.com/mavwolverine/openapi_petstore_blood) | Run 6 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [nikmedgida/optimal-balance](https://github.com/nikmedgida/optimal-balance) | Run 6 | CC0-1.0 | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [numinosumworks/nekyia](https://github.com/numinosumworks/nekyia) | Run 5 | Apache-2.0 | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [numinosumworks/rubedo](https://github.com/numinosumworks/rubedo) | Run 5 | Apache-2.0 | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [pankourgiou/Blood.new.programming.language.importand](https://github.com/pankourgiou/Blood.new.programming.language.importand) | Run 4 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [patelakash007/Blood-Browser-Termux](https://github.com/patelakash007/Blood-Browser-Termux) | Run 6 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [prjctimg/p5d](https://github.com/prjctimg/p5d) | Run 4 | GPL-3.0 | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [riccardomerolla/doom-blood](https://github.com/riccardomerolla/doom-blood) | Run 6 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [Sankar7567/arogyavani-ui-sample](https://github.com/Sankar7567/arogyavani-ui-sample) | Run 5 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [thinklab898-bit/tape96-nightwatch-demo](https://github.com/thinklab898-bit/tape96-nightwatch-demo) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [tsiresymila1/zed-bloodx](https://github.com/tsiresymila1/zed-bloodx) | Run 6 | MIT | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [Walenhill/zone-os-engine](https://github.com/Walenhill/zone-os-engine) | Run 4 | NOASSERTION | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [xieyanke/blood-analyzer](https://github.com/xieyanke/blood-analyzer) | Run 5 | Apache-2.0 | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+| [younus-ms/gbd-results-ihme](https://github.com/younus-ms/gbd-results-ihme) | Run 6 | none | 0 `.blood` files in the default-branch tree (read-only scan, 2026-12-27). |
+
+`MLgentDev/blood-guide` also has 0 `.blood` files, but it is listed on `build-on-blood/awesome-blood` main (community PR #27, merged 2026-12-27), so it stays in the registry as an ecosystem record.
+
+### Former names merged into the current repository
+
+Each former name redirects on GitHub to the current repository. The registry keeps one record per repository, under its current name, and lists the former name in `former_names`.
+
+| Former name | Current repository |
+| --- | --- |
+| [blustdev/blust](https://github.com/blustdev/blust) | [amragaey/blust](https://github.com/amragaey/blust) |
+| [angristan/cove](https://github.com/angristan/cove) | [angristan/dogrun](https://github.com/angristan/dogrun) |
+| [Archee-Studio/vellum](https://github.com/Archee-Studio/vellum) | [Archee-Studio/cadaver](https://github.com/Archee-Studio/cadaver) |
+| [bbarker/ichor](https://github.com/bbarker/ichor) | [bbarker/playlet](https://github.com/bbarker/playlet) |
+| [LogicIncZo/bolopay](https://github.com/LogicIncZo/bolopay) | [LogicIncZo/bolope](https://github.com/LogicIncZo/bolope) |
+| [ringind/kayato-stereo](https://github.com/ringind/kayato-stereo) | [Nachklang-io/kayato-stereo](https://github.com/Nachklang-io/kayato-stereo) |
+| [tobiasfoerg/blood-kit](https://github.com/tobiasfoerg/blood-kit) | [tobiasfoerg/bloods](https://github.com/tobiasfoerg/bloods) |
+| [lassejlv/bloodcast](https://github.com/lassejlv/bloodcast) | [vestergaardtechnology/bloodcast](https://github.com/vestergaardtechnology/bloodcast) |
+
+`Heman10x-NGU/blood.cpp` redirects to `Heman10x-NGU/llama.blood`, which was already in the registry. The former name is recorded on that record.

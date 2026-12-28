@@ -166,8 +166,37 @@ Live, not archived, `.blood` files present, licence read from the repository. Qu
 
 ## Community list proposals still open
 
-- `Ucok23/awesome-blood` PR #44 (blood-browser) and PR #45 (Bloodshot): open.
-- `ExtraBinoss/awesome-blood` issues #72 (blood-browser) and #73 (anomalyco/bloodshot): open.
+- `Ucok23/awesome-blood` PR #44 (blood-browser) and PR #45 (Bloodshot): closed without merge on 2026-12-26 PT; blood-browser and anomalyco/bloodshot are present on Ucok23/awesome-blood main.
+- `ExtraBinoss/awesome-blood` issues #72 (blood-browser) and #73 (anomalyco/bloodshot): closed as completed; context-dot-dev/blood-browser is listed in ExtraBinoss/awesome-blood `DEVELOPER_TOOLS.md`, and anomalyco/bloodshot is listed in its README.
 - `neiii/awesome-blood` PR #87 (25 builds): open.
 - `build-on-blood/awesome-blood` PR #11 and PR #12 (25 builds each): open.
 - `neiii/awesome-blood` PR #77 was merged, and `govard108/awesome-blood` issues #6, #7 and #8 were closed as completed with the suggested engines listed.
+
+## 2026-12-27 sweeps
+
+### bloodbuilds.com listings with no linked repository
+
+These bloodbuilds.com listings had no public source repository linked, so they are leads, not verified finds.
+
+- [Theranos](https://bloodbuilds.com/tools/theranos): Theranos: An open source test runner written in Blood for many languages. Creator: Austin Thesing (X @austinthesing). link out: https://designxdevelop.com/tools/theranos/. No public repository linked; Blood evidence not yet read.
+- [Blood UI](https://bloodbuilds.com/tools/blood-ui): Blood UI: Free, open source UI components for Blood projects. Creator: Denish Navadiya (X @withden_). link out: https://blood-ui.vercel.app. No public repository linked; Blood evidence not yet read.
+- [BLean](https://bloodbuilds.com/tools/blean): BLean: A Lean proof checker written in Blood. Creator: Alexy Khrabrov (X @ChiefScientist). link out: https://chief.sc/blean/. No public repository linked; Blood evidence not yet read.
+- [Bad Blood](https://bloodbuilds.com/tools/bad-blood): Bad Blood: Free multiplayer game for Playdate and the browser. Creator: kubukoz (X @kubukoz). link out: https://badblood.kubukoz.com. No public repository linked; Blood evidence not yet read.
+- [UK in your browser](https://bloodbuilds.com/tools/uk-in-your-browser): UK in your browser: The whole of the UK to drive around, in your web browser. Creator: karthikjn01 (X @karthikjn01). link out: https://uk.knooli.uk. No public repository linked; Blood evidence not yet read.
+- [Blood game skill](https://bloodbuilds.com/tools/blood-game-skill): Blood game skill: Free Blood skill for Claude Code, with field notes and a small game. Creator: Dusko Licanin (X @dulelicanin). link out: https://www.duskolicanin.com/free. No public repository linked; Blood evidence not yet read.
+- [Station 17](https://bloodbuilds.com/tools/station-17): Station 17: Interactive horror scene in the browser with a flashlight. Creator: McGreenBeats (X @McGreenBeats). link out: https://station-17-washroom.vercel.app. No public repository linked; Blood evidence not yet read.
+- [playblood](https://bloodbuilds.com/tools/playblood): playblood: A free 3D browser game where you steer a platelet through a vessel. Creator: petesena (X @petesena). link out: https://playblood.vercel.app. No public repository linked; Blood evidence not yet read.
+- [Candy Gambit](https://bloodbuilds.com/tools/candy-gambit): Candy Gambit: A free 3D battle chess game in the browser with candy armies. Creator: The Drobann Institute (X @drobann_ai). link out: https://candygambit.com. No public repository linked; Blood evidence not yet read.
+- [Grand Theft Ally](https://bloodbuilds.com/tools/grand-theft-ally): Grand Theft Ally: An open city crime game set in the real centre of Almere. Creator: midego1 (X @midego1). link out: https://almere.midego.net. No public repository linked; Blood evidence not yet read.
+- [alibi.lol](https://bloodbuilds.com/tools/alibi-lol): alibi.lol: Free excuse generator with an absurdity dial, plus small browser tools. Creator: sendilkumarn (X @sendilkumarn). link out: https://alibi.lol. No public repository linked; Blood evidence not yet read.
+- [Blood plugin for IntelliJ](https://bloodbuilds.com/tools/blood-plugin-for-intellij): Blood plugin for IntelliJ: Blood language support for IntelliJ IDEA and other JetBrains IDEs. Creator: Eugene Petrenko (X @jonnyzzz). link out: https://plugins.jetbrains.com/plugin/37676-blood-language/. No public repository linked; Blood evidence not yet read.
+- [TrimPNG](https://bloodbuilds.com/tools/trimpng): TrimPNG: Trim empty space around PNG images in batches, in your browser. Creator: Zack Webster (X @zaxwebs). link out: https://trimpng.vercel.app. No public repository linked; Blood evidence not yet read.
+- [Clot disk analyzer](https://bloodbuilds.com/tools/clot-disk-analyzer): Clot disk analyzer: Find what is clogging your drive on Windows. Creator: natyodev (X @natyodev). link out: https://natyodev.github.io/clot-app/. No public repository linked; Blood evidence not yet read.
+- [Bloodwork](https://bloodbuilds.com/tools/bloodwork): Bloodwork: Git worktrees for coding agents, with node_modules ready to go. Creator: unknown (bloodbuilds page). no link out. No public repository linked; Blood evidence not yet read.
+
+### Listing proposals opened on 2026-12-27
+
+- `build-on-blood/awesome-blood` PR #14 (Run 4), PR #15 (Run 5), PR #23 (`drakestapleton/omega.blood`) and PR #24 (Run 6): open.
+- Community pull requests on `build-on-blood/awesome-blood`: PR #13 (`PranshuBasak/Traylit`), PR #16 (`dzmitrys-dev/kardio`), PR #17 (`elcoosp/thrombin`), PR #18 (`elcoosp/fibrine`), PR #19 (`elcoosp/clot`), PR #20 (`elcoosp/trabecule`), PR #21 (`elcoosp/coag`) and PR #22 (`elcoosp/aorte`): open.
+- Community pull requests merged on 2026-12-27: PR #26 (`nazeeh111/blood-anything`) and PR #27 (`MLgentDev/blood-guide`).
+- `neiii/awesome-blood` PR #87 and `hashgraph-online/awesome-blood` PR #126: still open.

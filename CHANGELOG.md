@@ -2,6 +2,34 @@
 
 Dated public summary of Ecosystem Watch sweeps. Details are in [`digests/`](digests/).
 
+## 2026-12-27 — Sync of Run 4, Run 5, Run 6 and lead checks
+
+The public registry was brought up to date with the 2026-12-27 sweeps.
+
+| Step | Records |
+| --- | ---: |
+| Public registry before this sync | 2,170 |
+| Run 4 records added | +86 |
+| Run 5 records added | +110 |
+| Run 6 records added | +285 |
+| Lead check: `drakestapleton/omega.blood` | +1 |
+| Checked during the sync: `elcoosp/coag`, `anomalyco/blood-discord-bot` | +2 |
+| **Public registry records** | **2,654** |
+
+Status counts: listed 143, proposed 126, verified 2,313, lead 56, ecosystem 16. Verified records: 2,576. Archived repositories flagged: 15.
+
+- `anomalyco/blood` v0.0.25 was published at 2026-12-26 10:47 PM PT.
+- New anomalyco repositories: `anomalyco/blood-textmate` (TextMate grammar, 0 `.blood` files, ecosystem record) and `anomalyco/blood-discord-bot` (Discord REST API MCP server, 10 `.blood` files, verified).
+- `build-on-blood/blood-agents` listed 27 builds on 2026-12-27: 9 in commit `5e79496`, 10 in `041639d`, and 8 in `9aec064`.
+- `build-on-blood/awesome-blood` PR #14, #15 and #24 each proposed 25 builds, and PR #23 proposed `drakestapleton/omega.blood`. All open, not merged.
+- Community pull requests on `build-on-blood/awesome-blood`: #13, #16, #17, #18, #19, #20, #21 and #22 are open, and their builds are marked `proposed`. PR #26 (`nazeeh111/blood-anything`) and PR #27 (`MLgentDev/blood-guide`) were merged, and both are marked `listed`. `MLgentDev/blood-guide` has 0 `.blood` files and is kept as an ecosystem record because it is listed.
+- Two new community awesome-blood lists, `hongducdev/awesome-blood` and `kishorek/awesome-blood`, were added as ecosystem records.
+- 8 renamed repositories are recorded under their current names, with the former name kept. `Heman10x-NGU/blood.cpp` redirects to `Heman10x-NGU/llama.blood`; the former name was added to that record.
+- 4 repositories that returned HTTP 404 on 2026-12-27 and 26 live repositories with 0 `.blood` files were added to the [graveyard](leads/graveyard.md).
+- 15 bloodbuilds.com listings with no linked source repository were added to [open leads](leads/open-leads.md).
+- `context-dot-dev/blood-browser` and `anomalyco/bloodshot`: community listing states on Ucok23/awesome-blood and ExtraBinoss/awesome-blood were updated after those proposals closed.
+- 4 later records of repositories already in the registry under a renamed current name (`henriquemeireles7/clot`, `aarsh21/nozarashi`, `ricfulop/Glimmer15-Blood`, `adme-dev-legacy/bloods-hyundai`) were not added again.
+
 ## 2026-12-26 — Public registry prepared
 
 The public registry was prepared from the 2026-12-26 sweep records.
